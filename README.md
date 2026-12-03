@@ -9,4 +9,4 @@
 - [methodology/rubric.json](methodology/rubric.json): 評価配点
 - [STATUS.md](STATUS.md): 現状・次の作業
 
-Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は初期候補版。公開リポジトリに個人の保有銘柄、非公開投資仮説、秘密情報を保存しない。
+Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開発候補版。架空の統合例は `python -m analysis.run examples/synthetic.json`。実企業部分試験は [validation/fluence-observation.md](validation/fluence-observation.md)。公開リポジトリに個人の保有銘柄、非公開投資仮説、秘密情報を保存しない。

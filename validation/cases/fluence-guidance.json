@@ -1,0 +1,29 @@
+{
+  "case_id": "FLNC-FY2025-initial-guidance",
+  "selection": "Retrospective illustrative case, selected after outcomes known; not a predictive or independent test.",
+  "plan": {
+    "metric": "total_revenue",
+    "unit": "USD:millions",
+    "period_end": "2025-09-30",
+    "scope": "consolidated",
+    "basis": "US GAAP total revenue",
+    "published": "2024-11-25",
+    "low": 3600,
+    "high": 4400,
+    "source_url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-record-performance-2024-and-initiates",
+    "locator": "Fiscal Year 2025 Outlook"
+  },
+  "actual": {
+    "metric": "total_revenue",
+    "unit": "USD:millions",
+    "period_end": "2025-09-30",
+    "scope": "consolidated",
+    "basis": "US GAAP total revenue",
+    "published": "2025-11-24",
+    "value": 2262.83,
+    "source_url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-2025-financial-results-and-initiates",
+    "locator": "Consolidated Statements of Operations, Total revenue (USD thousands converted to millions)"
+  },
+  "comparison_as_of": "2025-11-24",
+  "limitations": "Initial guidance only; revisions and causal attribution not evaluated."
+}

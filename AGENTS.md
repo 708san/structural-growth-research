@@ -11,3 +11,5 @@
 分析の責任分離は methodology/hybrid.md を必読。数値入力・根拠・仮定を固定して analysis/engine.py の関数を呼び出す。実行不能なら計算未検証と明記。研究の結論は計算結果を解釈し反証した後に作る。重大リスクの判定結果を上書きしない。
 
 企業発掘・技術・経営の詳細手順は methodology/discovery.md。構造化計算は docs/input-contract.md に従い `python -m analysis.run RECORD.json` を優先する。入力と実行結果を区別し、出典の意味的妥当性は別途レビューする。
+
+専門理論は methodology/theory.md、評価校正は methodology/calibration.md、資金モデルは docs/funding-model.md を参照。資金調達の仮定と確定を区別する。

@@ -1,5 +1,12 @@
 # Structural Growth Research
 
-次世代産業の構造変化と企業の利益獲得能力を分析する研究エージェント。自動売買は対象外。
+次世代産業の構造変化と企業の利益獲得能力を分析する研究エージェント。ChatGPTを主実行環境、GitHubを研究方法の正本とする。自動売買は対象外。
 
-入口: [AGENTS.md](AGENTS.md)（初期構築中）。
+- [AGENTS.md](AGENTS.md): 起動・再開
+- [PROJECT_INSTRUCTIONS.md](PROJECT_INSTRUCTIONS.md): ChatGPT設定
+- [docs/design.md](docs/design.md): 要求・設計・受入
+- [methodology/research.md](methodology/research.md): 調査方法
+- [methodology/rubric.json](methodology/rubric.json): 評価配点
+- [STATUS.md](STATUS.md): 現状・次の作業
+
+Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は初期候補版。公開リポジトリに個人の保有銘柄、非公開投資仮説、秘密情報を保存しない。

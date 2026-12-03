@@ -1,0 +1,24 @@
+{
+  "version": "0.1",
+  "scale": {
+    "0": "明確に不適合",
+    "1": "強みが乏しい",
+    "2": "重大な懸念",
+    "3": "合理的仮説・検証途上",
+    "4": "明確な強みと実績",
+    "5": "強固な優位性・客観実績"
+  },
+  "weights": {
+    "macro": 10,
+    "industry": 15,
+    "value_capture": 20,
+    "technology": 15,
+    "management": 15,
+    "vision": 10,
+    "financial": 5,
+    "valuation": 10
+  },
+  "unknown": null,
+  "critical_risk": "hold",
+  "status": "provisional"
+}

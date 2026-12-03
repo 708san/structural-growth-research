@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "as_of": "2025-01-01",
+  "currency": "JPY",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "架空の計算検証用仮定。実在企業の情報ではない。",
+      "source_ids": []
+    }
+  ],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    }
+  },
+  "models": [
+    {
+      "kind": "scenario",
+      "inputs": {
+        "current_cap": {
+          "value": 100,
+          "unit": "JPY:millions",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "market": {
+          "value": 1000,
+          "unit": "JPY:millions",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "share": {
+          "value": 0.2,
+          "unit": "ratio",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "margin": {
+          "value": 0.1,
+          "unit": "ratio",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "pe": {
+          "value": 25,
+          "unit": "multiple",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "dilution": {
+          "value": 0.25,
+          "unit": "ratio",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "years": {
+          "value": 5,
+          "unit": "years",
+          "claim_ids": [
+            "A1"
+          ]
+        }
+      }
+    }
+  ]
+}

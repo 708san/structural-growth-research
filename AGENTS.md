@@ -13,3 +13,5 @@
 企業発掘・技術・経営の詳細手順は methodology/discovery.md。構造化計算は docs/input-contract.md に従い `python -m analysis.run RECORD.json` を優先する。入力と実行結果を区別し、出典の意味的妥当性は別途レビューする。
 
 専門理論は methodology/theory.md、評価校正は methodology/calibration.md、資金モデルは docs/funding-model.md を参照。資金調達の仮定と確定を区別する。
+
+産業別調査は methodology/sector-guides.md、採点は methodology/rating-anchors.md、試験は validation/pilot-protocol.md を参照。資金モデルと株式価値を統合した funding_valuation を利用可能。資金不足の条件付き結果を現実の破綻と混同しない。

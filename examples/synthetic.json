@@ -119,6 +119,206 @@
           ]
         }
       }
+    },
+    {
+      "kind": "funding_valuation",
+      "inputs": {
+        "initial_cash": {
+          "value": 20,
+          "unit": "JPY:millions",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "initial_shares": {
+          "value": 10,
+          "unit": "shares:millions",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "current_cap": {
+          "value": 100,
+          "unit": "JPY:millions",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "terminal_profit": {
+          "value": 20,
+          "unit": "JPY:millions",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "terminal_pe": {
+          "value": 25,
+          "unit": "multiple",
+          "claim_ids": [
+            "A1"
+          ]
+        },
+        "years": [
+          {
+            "revenue": {
+              "value": 100,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "gross_margin": {
+              "value": 0.4,
+              "unit": "ratio",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "cash_opex": {
+              "value": 60,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "capex": {
+              "value": 10,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "working_capital_increase": {
+              "value": 5,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "cash_tax": {
+              "value": 0,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "cash_interest": {
+              "value": 0,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "debt_net_flow": {
+              "value": 0,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "equity_raise": {
+              "value": 40,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "issue_price": {
+              "value": 4,
+              "unit": "JPY/share",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "minimum_cash": {
+              "value": 5,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            }
+          },
+          {
+            "revenue": {
+              "value": 300,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "gross_margin": {
+              "value": 0.4,
+              "unit": "ratio",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "cash_opex": {
+              "value": 60,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "capex": {
+              "value": 10,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "working_capital_increase": {
+              "value": 5,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "cash_tax": {
+              "value": 0,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "cash_interest": {
+              "value": 0,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "debt_net_flow": {
+              "value": 0,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "equity_raise": {
+              "value": 0,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "issue_price": {
+              "value": 0,
+              "unit": "JPY/share",
+              "claim_ids": [
+                "A1"
+              ]
+            },
+            "minimum_cash": {
+              "value": 5,
+              "unit": "JPY:millions",
+              "claim_ids": [
+                "A1"
+              ]
+            }
+          }
+        ]
+      }
     }
   ]
 }

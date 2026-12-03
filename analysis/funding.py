@@ -28,3 +28,20 @@ def funding_path(initial_cash, initial_shares, years):
             break
     status="cash_shortfall" if cash<0 else "below_reserve" if any(r["funding_gap"]>0 for r in rows) else "modeled_funded"
     return {"status":status,"years":rows,"first_cash_surplus_year":next((r["year"] for r in rows if r["cash_operating_surplus"]>=0),None)}
+
+def funding_valuation(initial_cash, initial_shares, years, current_cap, terminal_profit, terminal_pe):
+    """Conditional terminal price; stop on funding gaps rather than invent financing."""
+    _numbers(current_cap,terminal_profit,terminal_pe)
+    if current_cap<=0 or terminal_pe<=0 or terminal_profit<0:
+        raise ValueError("invalid terminal profit model")
+    result=funding_path(initial_cash,initial_shares,years)
+    result["valuation"]=None
+    if result["status"]=="modeled_funded":
+        from analysis.engine import cagr
+        terminal_cap=terminal_profit*terminal_pe
+        last=result["years"][-1]
+        multiple=terminal_cap/current_cap*last["original_ownership_fraction"]
+        _numbers(terminal_cap,multiple)
+        result["valuation"]={"future_cap":terminal_cap,"share_multiple":multiple,
+                             "annualized_price_return":cagr(1,multiple,len(years))}
+    return result

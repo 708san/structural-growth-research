@@ -6,6 +6,8 @@ from analysis.metrics import finite
 from analysis.engine import scenario, assess
 from analysis.reverse import implied_growth
 from analysis.evidence import validate
+from analysis.funding import funding_valuation
+import hashlib
 
 RUBRIC=Path(__file__).resolve().parents[1]/"methodology/rubric.json"
 RISK_IDS={"liquidity","accounting","shareholder","technology","rights","regulation"}
@@ -14,8 +16,12 @@ MODELS={
     "reverse_dcf": (implied_growth, {"revenue":"money","margin":"ratio","years":"years","wacc":"ratio","terminal_growth":"ratio","cash":"money","debt":"money","target_equity":"money"})
 }
 
+FUNDING_FIELDS={k:"money" for k in ("revenue","cash_opex","capex","working_capital_increase","cash_tax","cash_interest","debt_net_flow","equity_raise","minimum_cash")}
+FUNDING_FIELDS.update(gross_margin="ratio",issue_price="price_per_share")
+FUNDING_START={"initial_cash":"money","initial_shares":"shares","current_cap":"money","terminal_profit":"money","terminal_pe":"multiple"}
+
 def run(record):
-    if not isinstance(record,dict) or record.get("schema_version")!=1:
+    if not isinstance(record,dict) or type(record.get("schema_version")) is not int or record.get("schema_version")!=1:
         raise ValueError("unsupported record")
     if not isinstance(record.get("sources"),list) or not isinstance(record.get("claims"),list) or not all(isinstance(x,dict) for x in record["sources"]+record["claims"]):
         raise ValueError("invalid evidence collections")
@@ -25,6 +31,8 @@ def run(record):
     claims={c["id"]:c for c in record["claims"]}
     def linked(refs):
         return isinstance(refs,list) and bool(refs) and all(isinstance(r,str) and r in claims and claims[r]["kind"]!="unknown" for r in refs)
+    def observed(refs):
+        return linked(refs) and any(claims[r]["kind"] in ("fact","third_party","company_claim") for r in refs)
     currency=record.get("currency")
     unit=record.get("money_unit")
     if not isinstance(currency,str) or len(currency)!=3 or not currency.isascii() or not currency.isalpha() or currency!=currency.upper() or unit not in ("units","thousands","millions","billions"):
@@ -46,31 +54,54 @@ def run(record):
     for r in risks.values():
         if not isinstance(r,dict) or r.get("state") not in ("clear","unresolved","confirmed") or not r.get("reason"):
             raise ValueError("invalid risk")
-        if r["state"]!="unresolved" and not linked(r.get("claim_ids")):
+        if r["state"]!="unresolved" and not observed(r.get("claim_ids")):
             raise ValueError("risk evidence missing")
     assessment=assess(rubric["weights"],{k:r["value"] for k,r in ratings.items()},[r["state"] for r in risks.values()])
     outputs=[]
-    models=record.get("models",[])
-    if not isinstance(models,list):
-        raise ValueError("models must be list")
-    for model in models:
-        if not isinstance(model,dict) or model.get("kind") not in MODELS:
-            raise ValueError("unknown model")
-        fn,spec=MODELS[model["kind"]]
-        inputs=model.get("inputs")
+    def decode(inputs,spec):
         if not isinstance(inputs,dict) or set(inputs)!=set(spec):
             raise ValueError("model inputs mismatch")
         args={}
+        bases={}
         for k,u in spec.items():
             item=inputs[k]
             if not isinstance(item,dict) or not finite(item.get("value")) or not linked(item.get("claim_ids")):
                 raise ValueError("missing number or basis: "+k)
-            expected=currency+":"+unit if u=="money" else u
+            expected={"money":currency+":"+unit,"shares":"shares:"+unit,"price_per_share":currency+"/share"}.get(u,u)
             if item.get("unit")!=expected:
                 raise ValueError("unit mismatch: "+k)
             args[k]=item["value"]
-        outputs.append({"kind":model["kind"],"result":fn(**args)})
-    return {"assessment":assessment,"models":outputs,"limitations":"Structural checks only; not verification of source truth or investment merit."}
+            bases[k]=sorted(set(claims[r]["kind"] for r in item["claim_ids"]))
+        return args,bases
+    models=record.get("models",[])
+    if not isinstance(models,list):
+        raise ValueError("models must be list")
+    for model in models:
+        if not isinstance(model,dict):
+            raise ValueError("invalid model")
+        kind=model.get("kind")
+        if kind=="funding_valuation":
+            inputs=model.get("inputs")
+            if not isinstance(inputs,dict) or set(inputs)!=set(FUNDING_START)|{"years"}:
+                raise ValueError("funding inputs mismatch")
+            args,bases=decode({k:inputs[k] for k in FUNDING_START},FUNDING_START)
+            if not isinstance(inputs["years"],list) or not 1<=len(inputs["years"])<=50:
+                raise ValueError("invalid funding horizon")
+            pairs=[decode(y,FUNDING_FIELDS) for y in inputs["years"]]
+            args["years"]=[p[0] for p in pairs]
+            bases["years"]=[p[1] for p in pairs]
+            result=funding_valuation(**args)
+            if result["status"]!="modeled_funded":
+                assessment["gate"]="hold"
+        elif kind in MODELS:
+            fn,spec=MODELS[kind]
+            args,bases=decode(model.get("inputs"),spec)
+            result=fn(**args)
+        else:
+            raise ValueError("unknown model")
+        outputs.append({"kind":kind,"result":result,"basis_kinds":bases})
+    digest=hashlib.sha256(json.dumps(record,sort_keys=True,ensure_ascii=False,separators=(",",":"),allow_nan=False).encode()).hexdigest()
+    return {"assessment":assessment,"models":outputs,"input_sha256":digest,"rubric_version":rubric["version"],"limitations":"Structural checks only; not verification of source truth or investment merit."}
 
 def main():
     parser=argparse.ArgumentParser()

@@ -6,3 +6,5 @@
 部分検証: [3社の公開売上計画の事後照合](pilot-guidance-observation.md)。既存3社の固定選定は維持。期間差・事後編集・会社予測のため、全軸評価、エージェント予測、比較実験の代替ではない。
 
 Fluenceの公開数値・原典の部分統合試験: [fluence-integration.md](fluence-integration.md)。既存対象・基準日を維持。全軸評価と独立比較は未完了。
+
+Mobileye公開資料の部分統合試験: [mobileye-integration.md](mobileye-integration.md)。全軸・独立比較は未完了。

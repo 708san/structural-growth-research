@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "entity": "Mobileye Global Inc.",
+    "scope": "consolidated",
+    "kind": "actual",
+    "period_start": "2024-12-29",
+    "period_end": "2025-09-27",
+    "raw_unit": "USD:millions",
+    "unit": "USD:millions"
+  },
+  "rows": [
+    {
+      "id": "N1",
+      "metric": "revenue",
+      "raw_value": "1448",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP recognized revenue"
+    },
+    {
+      "id": "N2",
+      "metric": "revenue",
+      "raw_value": "1164",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "period_start": "2023-12-31",
+      "period_end": "2024-09-28"
+    },
+    {
+      "id": "N3",
+      "metric": "gross_profit",
+      "raw_value": "702",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP gross profit"
+    },
+    {
+      "id": "N4",
+      "metric": "operating_profit",
+      "raw_value": "-300",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP operating loss"
+    },
+    {
+      "id": "N5",
+      "metric": "operating_cf",
+      "raw_value": "489",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "Operating cash flow"
+    },
+    {
+      "id": "N6",
+      "metric": "capex",
+      "raw_value": "52",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "Cash purchases of property and equipment"
+    },
+    {
+      "id": "N7",
+      "metric": "cash",
+      "raw_value": "1749",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "Cash and cash equivalents",
+      "period_start": "2025-09-27",
+      "period_end": "2025-09-27"
+    },
+    {
+      "id": "N8",
+      "metric": "acquired_intangible_amortization",
+      "raw_value": "333",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Acquired intangible amortization addback"
+    },
+    {
+      "id": "N9",
+      "metric": "share_based_compensation",
+      "raw_value": "206",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Share based compensation addback"
+    },
+    {
+      "id": "N10",
+      "metric": "adjusted_operating_profit",
+      "raw_value": "239",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Company non-GAAP adjusted operating income"
+    },
+    {
+      "id": "N11",
+      "metric": "system_revenue",
+      "raw_value": "478",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "EyeQ and SuperVision revenue",
+      "period_start": "2025-06-29",
+      "period_end": "2025-09-27"
+    },
+    {
+      "id": "N12",
+      "metric": "systems_shipped",
+      "raw_value": "9.2",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Millions of EyeQ and SuperVision systems shipped",
+      "period_start": "2025-06-29",
+      "period_end": "2025-09-27",
+      "raw_unit": "quantity:million_systems",
+      "unit": "quantity:million_systems"
+    },
+    {
+      "id": "N13",
+      "metric": "average_system_price",
+      "raw_value": "51.7",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Reported USD per system",
+      "period_start": "2025-06-29",
+      "period_end": "2025-09-27",
+      "raw_unit": "USD:millions/quantity:million_systems",
+      "unit": "USD:millions/quantity:million_systems"
+    },
+    {
+      "id": "N14",
+      "metric": "system_revenue",
+      "raw_value": "457",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "EyeQ and SuperVision revenue",
+      "period_start": "2024-06-30",
+      "period_end": "2024-09-28"
+    },
+    {
+      "id": "N15",
+      "metric": "systems_shipped",
+      "raw_value": "8.6",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Millions of EyeQ and SuperVision systems shipped",
+      "period_start": "2024-06-30",
+      "period_end": "2024-09-28",
+      "raw_unit": "quantity:million_systems",
+      "unit": "quantity:million_systems"
+    },
+    {
+      "id": "N16",
+      "metric": "average_system_price",
+      "raw_value": "53.3",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Reported USD per system",
+      "period_start": "2024-06-30",
+      "period_end": "2024-09-28",
+      "raw_unit": "USD:millions/quantity:million_systems",
+      "unit": "USD:millions/quantity:million_systems"
+    },
+    {
+      "id": "N17",
+      "metric": "design_win_conversion_rate",
+      "raw_value": null,
+      "claim_ids": [],
+      "definition": "Comparable design win to actual production conversion rate",
+      "unit": "ratio",
+      "missing_reason": "Not verified in selected publications"
+    }
+  ]
+}

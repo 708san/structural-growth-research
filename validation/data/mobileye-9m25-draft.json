@@ -1,0 +1,126 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "entity": "Mobileye Global Inc.",
+  "currency": "USD",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2025-results-and-provides",
+      "published": "2025-10-23",
+      "accessed": "2026-12-04",
+      "locator": "Condensed Consolidated Statements of Operations"
+    },
+    {
+      "id": "S2",
+      "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2025-results-and-provides",
+      "published": "2025-10-23",
+      "accessed": "2026-12-04",
+      "locator": "Condensed Consolidated Cash Flows and Balance Sheets"
+    },
+    {
+      "id": "S3",
+      "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2025-results-and-provides",
+      "published": "2025-10-23",
+      "accessed": "2026-12-04",
+      "locator": "Reconciliation of GAAP Operating Income (Loss) and Margin to Non-GAAP Adjusted Operating Income and Margin"
+    },
+    {
+      "id": "S4",
+      "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2025-results-and-provides",
+      "published": "2025-10-23",
+      "accessed": "2026-12-04",
+      "locator": "Supplemental Information - Average System Price"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F1",
+      "kind": "fact",
+      "text": "The public nine-month consolidated statements for September 27 2025 and September 28 2024 report revenue 1448 and 1164, gross profit 702 and 500, operating loss 300 and 3139; amounts USD millions.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "fact",
+      "text": "Nine months 2025: operating cash flow 489, purchases of property and equipment 52, cash and equivalents at September 27 1749; USD millions.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "fact",
+      "text": "Nine months 2025: GAAP operating loss 300, acquired intangible amortization 333, share-based compensation 206, adjusted operating income 239; USD millions. These are disclosed reconciliation figures, not independent verification.",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "fact",
+      "text": "Q3 2025: combined EyeQ and SuperVision revenue 478 million USD, systems shipped 9.2 million, reported average system price 51.7 USD. Q3 2024: 457 million USD, 8.6 million units, 53.3 USD. Published at displayed precision.",
+      "source_ids": [
+        "S4"
+      ]
+    }
+  ],
+  "observations": [],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    }
+  },
+  "models": []
+}

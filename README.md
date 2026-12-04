@@ -29,3 +29,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 長期構造推論: [調査手順](methodology/strategic-inference.md)、任意の[因果鎖検査](docs/causal-audit.md) `python -m analysis.causal examples/causal-synthetic.json`。
 
 案件型事業の調査: [手順](methodology/project-business.md)、[Fluence公開資料の部分統合試験](validation/fluence-integration.md)。
+
+設計採用型事業: [調査手順](methodology/design-win-business.md)、[Mobileye部分統合試験](validation/mobileye-integration.md)。

@@ -11,6 +11,8 @@ import hashlib
 from datetime import date
 from analysis.observations import validate_observations, decode_observation
 from analysis.comparison import breakdown
+from analysis.review import review_status
+from analysis.periods import annual_periods
 
 RUBRIC=Path(__file__).resolve().parents[1]/"methodology/rubric.json"
 RISK_IDS={"liquidity","accounting","shareholder","technology","rights","regulation"}
@@ -66,6 +68,7 @@ def run(record):
             raise ValueError("risk evidence missing")
     assessment=assess(rubric["weights"],{k:r["value"] for k,r in ratings.items()},[r["state"] for r in risks.values()])
     assessment["breakdown"]=breakdown(rubric["weights"],{k:r["value"] for k,r in ratings.items()})
+    review=review_status(record.get("review"),claims)
     outputs=[]
     def decode(inputs,spec):
         if not isinstance(inputs,dict) or set(inputs)!=set(spec):
@@ -92,6 +95,7 @@ def run(record):
         if not isinstance(model,dict):
             raise ValueError("invalid model")
         kind=model.get("kind")
+        periods=None
         if kind=="funding_valuation":
             inputs=model.get("inputs")
             if not isinstance(inputs,dict) or set(inputs)!=set(FUNDING_START)|{"years"}:
@@ -100,6 +104,8 @@ def run(record):
             if not isinstance(inputs["years"],list) or not 1<=len(inputs["years"])<=50:
                 raise ValueError("invalid funding horizon")
             pairs=[decode(y,FUNDING_FIELDS) for y in inputs["years"]]
+            if strict:
+                periods=annual_periods(inputs["years"],observations,date.fromisoformat(record["as_of"]))
             args["years"]=[p[0] for p in pairs]
             bases["years"]=[p[1] for p in pairs]
             result=funding_valuation(**args)
@@ -116,9 +122,11 @@ def run(record):
             def kinds(items):
                 return {k:([kinds(y) for y in v] if isinstance(v,list) else observations[v["observation_id"]]["kind"]) for k,v in items.items()}
             output["observation_kinds"]=kinds(model["inputs"])
+        if periods is not None:
+            output["periods"]=periods
         outputs.append(output)
     digest=hashlib.sha256(json.dumps(record,sort_keys=True,ensure_ascii=False,separators=(",",":"),allow_nan=False).encode()).hexdigest()
-    return {"assessment":assessment,"models":outputs,"input_sha256":digest,"rubric_version":rubric["version"],"limitations":"Structural checks only; not verification of source truth or investment merit."}
+    return {"review":review,"assessment":assessment,"models":outputs,"input_sha256":digest,"rubric_version":rubric["version"],"limitations":"Structural checks only; not verification of source truth or investment merit."}
 
 def main():
     parser=argparse.ArgumentParser()

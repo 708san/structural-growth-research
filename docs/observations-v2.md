@@ -1,3 +1,5 @@
 # 研究入力契約 v2（厳密モード）
-v1は後方互換のため残すが、実企業の新規計算ではv2を優先。schema_version=2、entity（企業ID）、observations配列を追加。各数値はid、metric（モデル引数名）、entity、scope、definition、unit、value、kind、period_start、period_end、claim_idsを持つ。kindはactual（実績）、company_forecast（会社予測）、analyst_assumption（分析仮定）。実績の期間末は基準日以前、会社予測は会社主張、分析仮定は仮説または推論に結び付ける。数値の転記・通貨換算の根拠は主張に記録。モデル入力は {"observation_id":"N1"} のみ。別企業・別指標・単位違いは拒否する。市場全体の数値も対象企業の研究レコードに紐付け、scopeに対象市場を明記。年次資金モデルは期間の重複・順序をAIが確認する（自動検査は未実装）。実績か予測かを最終出力に保持。資料の真実性、数値と原文の意味的一致、定義・期間の比較可能性はAIが確認する。
+v1は後方互換のため残すが、実企業の新規計算ではv2を優先。schema_version=2、entity（企業ID）、observations配列を追加。各数値はid、metric（モデル引数名）、entity、scope、definition、unit、value、kind、period_start、period_end、claim_idsを持つ。kindはactual（実績）、company_forecast（会社予測）、analyst_assumption（分析仮定）。実績の期間末は基準日以前、会社予測は会社主張、分析仮定は仮説または推論に結び付ける。数値の転記・通貨換算の根拠は主張に記録。モデル入力は {"observation_id":"N1"} のみ。別企業・別指標・単位違いは拒否する。市場全体の数値も対象企業の研究レコードに紐付け、scopeに対象市場を明記。年次資金モデルは同一行の期間一致、365日前後（364〜371日）の年次期間、基準日の翌日開始、連続性を検査する。決算期と基準日が一致しない場合は本モデルを無理に使わず、別途期間調整を検討。実績か予測かを最終出力に保持。資料の真実性、数値と原文の意味的一致、定義・期間の比較可能性はAIが確認する。
 評価は外部25、企業の質・財務65、価格10を分離出力。未評価を0と扱わない。総合点や保留状態を勝手に売買判断に変換しない。既存配点を変更していない。
+
+任意のreviewは methodology/review-checklist.md の8項目を numbers, macro, industry, technology, management, vision, valuation, counterevidence として指定。各項目state/reason/claim_idsを持つ。未入力はnot_reviewed。全項目passでもself_reviewedであり独立評価ではない。

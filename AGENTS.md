@@ -17,3 +17,5 @@
 産業別調査は methodology/sector-guides.md、採点は methodology/rating-anchors.md、試験は validation/pilot-protocol.md を参照。資金モデルと株式価値を統合した funding_valuation を利用可能。資金不足の条件付き結果を現実の破綻と混同しない。
 
 新規実企業の数理入力は docs/observations-v2.md の厳密モードを優先。methodology/review-checklist.md で意味的レビューし、機械検査だけで完了としない。外部環境・企業の質・株価の評価を分離表示する。
+
+詳細調査の完了判定には構造化reviewを利用し、未入力・不合格・未検証を明示。実企業試験は validation/pilot-plan.md の事前条件を維持する。

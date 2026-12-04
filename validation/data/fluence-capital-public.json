@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "as_of": "2025-12-31",
+  "entity": "Fluence Energy, Inc.",
+  "purpose": "Public numerical regression only; retrospective secondary price retrieval, not a private investment decision or an exact historical market capitalization.",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894125000081/flnc-20250930.htm",
+      "published": "2025-11-25",
+      "accessed": "2026-12-04",
+      "locator": "Cover (Nov 20 share counts); Item 1A LLC exchange terms; Note 2 earnings per share; balance sheet; Note 12 convertible notes; Item 7 results and free cash flow"
+    },
+    {
+      "id": "S2",
+      "url": "https://chartexchange.com/symbol/nasdaq-flnc/historical/",
+      "accessed": "2026-12-04",
+      "locator": "2025-12-31 unadjusted close USD 19.78; secondary reconstructed historical table; original publication timestamp not verified"
+    },
+    {
+      "id": "S3",
+      "url": "https://finance.yahoo.com/quote/FLNC/history/",
+      "accessed": "2026-12-04",
+      "locator": "2025-12-31 unadjusted close USD 19.78; secondary historical table; original publication timestamp not verified"
+    }
+  ],
+  "bridge": {
+    "price": 19.78,
+    "listed_shares": 131369447,
+    "exchangeable_units": 51499195,
+    "exchange_ratio": 1,
+    "price_date": "2025-12-31",
+    "share_date": "2025-11-20",
+    "as_of": "2025-12-31"
+  },
+  "financial": {
+    "period_end": "2025-09-30",
+    "revenue": 2262.83,
+    "cash": 690.768,
+    "debt_principal": 400,
+    "operating_cf": -145.538,
+    "ppe_purchase": 14.884,
+    "software_capex": 14.915,
+    "unit": "USD:millions"
+  },
+  "sensitivity": {
+    "years": 10,
+    "wacc": 0.1,
+    "terminal_growth": 0.025,
+    "normalized_fcff_margins": [
+      0.03,
+      0.05,
+      0.08
+    ],
+    "basis": "Illustrative sensitivity parameters, not estimates. Positive constant margin assumed from first projection year despite historical losses; annual growth constant. Fiscal-year base and quote date differ; excludes intervening cash flows, TRA, additional claims, leases and financing. Results are conditional diagnostics, not fair values."
+  }
+}

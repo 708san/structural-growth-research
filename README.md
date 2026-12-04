@@ -35,3 +35,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 プラットフォーム型事業: [調査手順](methodology/platform-business.md)、[NVIDIA部分統合試験](validation/nvidia-integration.md)。
 
 研究品質の監査: [比較試験手順](validation/paired-research-protocol.md)、`python -m analysis.quality pilot validation/data`。
+
+複雑な資本構成: [研究手順](methodology/capital-structure.md)、[Fluence公開数値の価値範囲試験](validation/fluence-capital-observation.md)。

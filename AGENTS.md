@@ -45,3 +45,5 @@
 プラットフォーム型事業では methodology/platform-business.md を参照。技術・補完資産・顧客内製・供給依存を区別し、売上分類の重複と現金指標の定義差を検証。
 
 研究品質の準備状況・比較試験は validation/paired-research-protocol.md。数値回帰と全軸評価、自己レビューと独立比較を区別する。未実施を合格としない。
+
+株式価値の範囲・複数クラス・交換可能な事業会社持分・転換社債・時点差は methodology/capital-structure.md を参照。連結事業と上場株のみの価値を無条件に比較しない。

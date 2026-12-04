@@ -12,3 +12,5 @@ Mobileye公開資料の部分統合試験: [mobileye-integration.md](mobileye-in
 NVIDIA公開資料の部分統合試験: [nvidia-integration.md](nvidia-integration.md)。事前選定3社で部分試験を実施。全軸・独立比較は未完了。
 
 形成的な対照試験の具体化: [paired-research-protocol.md](paired-research-protocol.md)。実際の別セッション比較は未実施。
+
+Fluenceの資本構成・逆算感度の部分試験: [fluence-capital-observation.md](fluence-capital-observation.md)。価格評価完了・独立比較ではない。

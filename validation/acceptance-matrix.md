@@ -14,3 +14,6 @@
 固定Forge: 041425cbde4817534858609e8c0eaf6367f2a871 (preview.11) の START, requirements, engineering-cycle, continuity, git-strategy を取得。current: 3fdc107c60e1c8d13c00f446cd26349b4a260824 (preview.13) の START, operational-cycle, target-quality, adaptive-operations を比較参照。固定版にoperational-cycleは存在せず、最新版への全面移行はしない。48要求すべての正式適合やネイティブSkill起動は未検証。
 観測: コネクタから固定版取得、コミットとブランチ、CIのログ取得、期待SHAでmain更新は過去の作業で実施。今回も直接git ls-remoteはDNS失敗。現行Python試験はUbuntu 3.11/3.13、権限contents:readの既存設定。GitHubの保護設定は未観測。開発専用入口なし、要求の検証対応不足、全版移送実証不足、操作マニュアル冒頭の旧版表記が課題。対応は DEVELOP.md、公開CLI回帰、同一CI内でgit archive→manifest照合→全試験の再実行。CI内の別ディレクトリはChatGPTへの全版転送でも別チャットでもない。
 既存の単一AI＋Python＋GitHubを維持する。別サービス/多重AIよりも今の未検証条件を優先。開発目的・評価配点・公開設定不変。実際の検査・統合結果は当該候補のActionsとコミットを参照。未実行の比較を合格にしない。
+
+## v0.26の追加観測
+R1/R6: 個人ライブラリへの過去研究4ファイルの保存、一覧からの取得、全ZIPバイトと内部hash一致を同一会話で観測。別チャット・Projectへの添付・完全版ローカル移送は未実証のため部分のまま。詳細は docs/research-archive.md。私的証跡は公開しない。

@@ -57,3 +57,5 @@
 重要な技術・知財・研究開発の資本配分は methodology/technology-capital.md を参照。登録請求項、製品実装、補完資産、代替方式と顧客価値を分け、経営判断の実行・成果・費用定義を確認。
 
 基盤開発・保守は [DEVELOP.md](DEVELOP.md) に従い研究実行と区別する。要求別の受入は validation/acceptance-matrix.md。試験対象SHA、変更影響、未達、次作業を確認する。
+
+私的な研究引継ぎの保存・再取得は docs/research-archive.md を参照。許可済み非公開保存先のみ、版付き保存・再取得・内容照合・別セッション実利用を区別。

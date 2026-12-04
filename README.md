@@ -47,3 +47,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 技術資産・研究開発: [方法](methodology/technology-capital.md)、[Mobileye部分試験](validation/mobileye-technology-observation.md)、`python -m analysis.research_cost validation/data/mobileye-rd-2022-24.json`。
 
 開発・保守: [DEVELOP.md](DEVELOP.md)、[要求別受入状況](validation/acceptance-matrix.md)。公開CLIと固定版再展開を自動試験で検査する。
+
+私的研究の保存・照合: [運用手順](docs/research-archive.md)、`python -m analysis.research_archive ARCHIVE.zip --expected-sha256 HASH`。

@@ -49,3 +49,5 @@ validation/paired-research-protocol.md に従い、既存fixtureの準備状況�
 技術・経営の詳細研究では methodology/technology-capital.md を必要に応じ利用。会計費用と研究開発現金・成果を区別し、法的状態未確認の権利を有効と断定しない。
 
 基盤開発は DEVELOP.md を参照。研究方法の利用と開発作業を区別する。
+
+研究の保存と再開には利用可能な個人ライブラリ等を確認し、docs/research-archive.md の版付き引継ぎと照合を利用可能。プロジェクト添付や共有設定の変更は行わない。

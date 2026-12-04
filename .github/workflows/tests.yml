@@ -16,3 +16,16 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -s tests -v
+      - name: Verify and execute a complete fixed-version export
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONDONTWRITEBYTECODE=1
+          snapshot="$(mktemp -d)"
+          manifest="$(mktemp)"
+          trap 'rm -rf "$snapshot"; rm -f "$manifest"' EXIT
+          python -B -m analysis.snapshot manifest . "$GITHUB_SHA" > "$manifest"
+          git archive "$GITHUB_SHA" | tar -x -C "$snapshot"
+          python -B -m analysis.snapshot verify "$snapshot" "$manifest" "$GITHUB_SHA"
+          cd "$snapshot"
+          python -B -m unittest discover -s tests -v

@@ -1,5 +1,5 @@
-# 試用運用ガイド v0.7.1
-状態: 運用試用候補。v0.7 CI成功 run 47248948316。投資予測力、別チャットでの再開、独立比較は未検証。
+# 試用運用ガイド
+状態: 運用試用候補。現行版・試験証跡は STATUS.md と対応する固定コミット/Actionsを参照。投資予測力、別チャットでの再開、独立比較は未検証。
 ## 初回設定
 ChatGPTプロジェクトを作成し PROJECT_INSTRUCTIONS.md の本文を登録。GitHub接続が利用できる場合は利用。新しいチャットでmainの完全SHA、AGENTS.md、OPERATIONS.mdの取得を確認し、必要なファイルの取得・Python実行を観測する。コネクタで読めない場合は公開raw URL、利用者が提供した固定版資料の順に試す。プロジェクト指示だけで実行権限が増えることはない。
 ## 日常運用
@@ -47,3 +47,5 @@ validation/paired-research-protocol.md に従い、既存fixtureの準備状況�
 発掘の証拠追跡は methodology/discovery-trace.md。検索前の計画hash保存と事後照合を区別し、未確認の法人対応や案件段階を残す。
 
 技術・経営の詳細研究では methodology/technology-capital.md を必要に応じ利用。会計費用と研究開発現金・成果を区別し、法的状態未確認の権利を有効と断定しない。
+
+基盤開発は DEVELOP.md を参照。研究方法の利用と開発作業を区別する。

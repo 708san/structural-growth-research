@@ -1,0 +1,322 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "entity": "Mobileye Global Inc.",
+  "currency": "USD",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1910139/000141057825000127/mbly-20241228x10k.htm",
+      "published": "2025-02-13",
+      "accessed": "2026-12-04",
+      "locator": "Item 7 Results of Operations, table and footnote (2), fiscal years 2022–2024"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1910139/000141057825000127/mbly-20241228x10k.htm",
+      "published": "2025-02-13",
+      "accessed": "2026-12-04",
+      "locator": "Note 2 Significant Accounting Policies, Research and development, net"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F1",
+      "kind": "fact",
+      "text": "FY2022, FY2023, FY2024 disclosed consolidated revenue 1869,2079,1654; net R&D expense 789,889,1083; R&D share-based compensation 153,212,244. USD millions, displayed precision.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "fact",
+      "text": "R&D reimbursements offset against recognized R&D costs: 58,89,91 for FY2022, FY2023, FY2024. USD millions. Company states R&D costs were expensed as incurred; does not establish cash outflows.",
+      "source_ids": [
+        "S2"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "Y2022_revenue",
+      "metric": "revenue",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "US GAAP consolidated recognized revenue",
+      "unit": "USD:millions",
+      "value": 1869,
+      "kind": "actual",
+      "period_start": "2021-12-26",
+      "period_end": "2022-12-31",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2022_rd_net_expense",
+      "metric": "rd_net_expense",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Reported net research and development expense",
+      "unit": "USD:millions",
+      "value": 789,
+      "kind": "actual",
+      "period_start": "2021-12-26",
+      "period_end": "2022-12-31",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2022_rd_expense_offset",
+      "metric": "rd_expense_offset",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Disclosed R&D reimbursements recognized as offsets to expense; not cash receipts",
+      "unit": "USD:millions",
+      "value": 58,
+      "kind": "actual",
+      "period_start": "2021-12-26",
+      "period_end": "2022-12-31",
+      "claim_ids": [
+        "F2"
+      ]
+    },
+    {
+      "id": "Y2022_rd_share_based_compensation",
+      "metric": "rd_share_based_compensation",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Share-based compensation included in disclosed R&D expense",
+      "unit": "USD:millions",
+      "value": 153,
+      "kind": "actual",
+      "period_start": "2021-12-26",
+      "period_end": "2022-12-31",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2023_revenue",
+      "metric": "revenue",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "US GAAP consolidated recognized revenue",
+      "unit": "USD:millions",
+      "value": 2079,
+      "kind": "actual",
+      "period_start": "2023-01-01",
+      "period_end": "2023-12-30",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2023_rd_net_expense",
+      "metric": "rd_net_expense",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Reported net research and development expense",
+      "unit": "USD:millions",
+      "value": 889,
+      "kind": "actual",
+      "period_start": "2023-01-01",
+      "period_end": "2023-12-30",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2023_rd_expense_offset",
+      "metric": "rd_expense_offset",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Disclosed R&D reimbursements recognized as offsets to expense; not cash receipts",
+      "unit": "USD:millions",
+      "value": 89,
+      "kind": "actual",
+      "period_start": "2023-01-01",
+      "period_end": "2023-12-30",
+      "claim_ids": [
+        "F2"
+      ]
+    },
+    {
+      "id": "Y2023_rd_share_based_compensation",
+      "metric": "rd_share_based_compensation",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Share-based compensation included in disclosed R&D expense",
+      "unit": "USD:millions",
+      "value": 212,
+      "kind": "actual",
+      "period_start": "2023-01-01",
+      "period_end": "2023-12-30",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2024_revenue",
+      "metric": "revenue",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "US GAAP consolidated recognized revenue",
+      "unit": "USD:millions",
+      "value": 1654,
+      "kind": "actual",
+      "period_start": "2023-12-31",
+      "period_end": "2024-12-28",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2024_rd_net_expense",
+      "metric": "rd_net_expense",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Reported net research and development expense",
+      "unit": "USD:millions",
+      "value": 1083,
+      "kind": "actual",
+      "period_start": "2023-12-31",
+      "period_end": "2024-12-28",
+      "claim_ids": [
+        "F1"
+      ]
+    },
+    {
+      "id": "Y2024_rd_expense_offset",
+      "metric": "rd_expense_offset",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Disclosed R&D reimbursements recognized as offsets to expense; not cash receipts",
+      "unit": "USD:millions",
+      "value": 91,
+      "kind": "actual",
+      "period_start": "2023-12-31",
+      "period_end": "2024-12-28",
+      "claim_ids": [
+        "F2"
+      ]
+    },
+    {
+      "id": "Y2024_rd_share_based_compensation",
+      "metric": "rd_share_based_compensation",
+      "entity": "Mobileye Global Inc.",
+      "scope": "consolidated",
+      "definition": "Share-based compensation included in disclosed R&D expense",
+      "unit": "USD:millions",
+      "value": 244,
+      "kind": "actual",
+      "period_start": "2023-12-31",
+      "period_end": "2024-12-28",
+      "claim_ids": [
+        "F1"
+      ]
+    }
+  ],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    }
+  },
+  "models": [],
+  "rd_basis": "net_expense_plus_identified_recognized_offsets",
+  "rd_periods": [
+    {
+      "revenue": {
+        "observation_id": "Y2022_revenue"
+      },
+      "rd_net_expense": {
+        "observation_id": "Y2022_rd_net_expense"
+      },
+      "rd_expense_offset": {
+        "observation_id": "Y2022_rd_expense_offset"
+      },
+      "rd_share_based_compensation": {
+        "observation_id": "Y2022_rd_share_based_compensation"
+      }
+    },
+    {
+      "revenue": {
+        "observation_id": "Y2023_revenue"
+      },
+      "rd_net_expense": {
+        "observation_id": "Y2023_rd_net_expense"
+      },
+      "rd_expense_offset": {
+        "observation_id": "Y2023_rd_expense_offset"
+      },
+      "rd_share_based_compensation": {
+        "observation_id": "Y2023_rd_share_based_compensation"
+      }
+    },
+    {
+      "revenue": {
+        "observation_id": "Y2024_revenue"
+      },
+      "rd_net_expense": {
+        "observation_id": "Y2024_rd_net_expense"
+      },
+      "rd_expense_offset": {
+        "observation_id": "Y2024_rd_expense_offset"
+      },
+      "rd_share_based_compensation": {
+        "observation_id": "Y2024_rd_share_based_compensation"
+      }
+    }
+  ]
+}

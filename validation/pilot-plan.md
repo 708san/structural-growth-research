@@ -14,3 +14,5 @@ NVIDIA公開資料の部分統合試験: [nvidia-integration.md](nvidia-integrat
 形成的な対照試験の具体化: [paired-research-protocol.md](paired-research-protocol.md)。実際の別セッション比較は未実施。
 
 Fluenceの資本構成・逆算感度の部分試験: [fluence-capital-observation.md](fluence-capital-observation.md)。価格評価完了・独立比較ではない。
+
+Mobileyeの技術・知財・経営判断・研究費の部分試験: [mobileye-technology-observation.md](mobileye-technology-observation.md)。全軸評価・独立比較・公式特許状態は未確認。

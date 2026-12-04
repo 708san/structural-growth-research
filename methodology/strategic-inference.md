@@ -22,3 +22,5 @@
 - US Department of Energy, Adoption Readiness Levels Framework, https://www.energy.gov/technologycommercialization/adoption-readiness-levels-arl-framework : 技術成熟度だけでは商用化リスクを把握できない。導入環境の障壁を別に見る。公式のARL採点は導入しない。
 - WIPO, Frequently Asked Questions: Patents, https://www.wipo.int/en/web/patents/faq_patents : 請求項による保護範囲の定義等。法的状態や効力は管轄・個別権利の原典で確認。
 既存の methodology/theory.md の利益獲得・産業構造・資本効率の考え方と併用する。実企業・基盤ありなしの比較による方法の有用性検証は未実施。
+
+重要な技術の請求項対応、経営の内製/外製/撤退判断、研究開発費の定義と成果は [technology-capital.md](technology-capital.md) を併用する。

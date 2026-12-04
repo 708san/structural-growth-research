@@ -43,3 +43,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 複数事業と全社財務: [入力契約](docs/consolidated-operations.md)、`python -m analysis.run examples/consolidated-synthetic-v2.json`。
 
 発掘の証拠追跡: [手順](methodology/discovery-trace.md)、`python -m analysis.discovery_trace examples/discovery-trace-synthetic.json`。
+
+技術資産・研究開発: [方法](methodology/technology-capital.md)、[Mobileye部分試験](validation/mobileye-technology-observation.md)、`python -m analysis.research_cost validation/data/mobileye-rd-2022-24.json`。

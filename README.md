@@ -2,6 +2,7 @@
 
 次世代産業の構造変化と企業の利益獲得能力を分析する研究エージェント。ChatGPTを主実行環境、GitHubを研究方法の正本とする。自動売買は対象外。
 
+- [OPERATIONS.md](OPERATIONS.md): 試用運用・評価・改良
 - [AGENTS.md](AGENTS.md): 起動・再開
 - [PROJECT_INSTRUCTIONS.md](PROJECT_INSTRUCTIONS.md): ChatGPT設定
 - [docs/design.md](docs/design.md): 要求・設計・受入

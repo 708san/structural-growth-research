@@ -19,3 +19,5 @@
 新規実企業の数理入力は docs/observations-v2.md の厳密モードを優先。methodology/review-checklist.md で意味的レビューし、機械検査だけで完了としない。外部環境・企業の質・株価の評価を分離表示する。
 
 詳細調査の完了判定には構造化reviewを利用し、未入力・不合格・未検証を明示。実企業試験は validation/pilot-plan.md の事前条件を維持する。
+
+試用運用は OPERATIONS.md と validation/operational-evaluation.md に従う。研究と開発を区別し、引継ぎ・改善記録は必要に応じテンプレートを使う。

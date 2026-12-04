@@ -43,3 +43,5 @@ validation/paired-research-protocol.md に従い、既存fixtureの準備状況�
 
 ## 複数事業
 事業ごとの研究を必要に応じ既存モデルまたは直接仮定で数理化し、docs/consolidated-operations.md の外部売上のみ・共通費未配賦条件で合算。条件が満たせなければ未実行。全社財務への連動は年次のみ。
+
+発掘の証拠追跡は methodology/discovery-trace.md。検索前の計画hash保存と事後照合を区別し、未確認の法人対応や案件段階を残す。

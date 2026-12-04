@@ -1,0 +1,5 @@
+# 将来の必要機能からの発掘と証拠の追跡（v0.23候補）
+AIは未来像、必要機能、制約、支払者、代替経路を考え、企業名を入れない検索から開始する。顧客・調達・公的実証・技術団体・部品供給・上場情報を辿る。市場の技術適用可能量、採算の成立する量、実際の導入、供給者売上、利益を分ける。顧客側資料の導入実績は、供給企業の名前・契約範囲を示さないこともある。実証採択・契約交渉・製品提供・稼働を別にし、補助金の上限を受取額や売上としない。大手の製品や子会社を発見した場合、上場法人との関係と事業寄与を別途確認。未確認は保留し、企業の規模や知名度を質の代理としない。未上場の企業も競合・代替技術として残す。特許・規格・原価比較や株価は詳細調査で扱う。
+## 任意の追跡検査
+既存v1台帳を拡張し、`python -m analysis.discovery_trace RECORD.json --plan-only` で調査条件とscopeのSHA-256を算出。検索前に外部保存したhashがある場合のみ `--expected-plan-hash HASH` を使用。事後作成を事前固定と呼ばない。計画変更は旧版と理由を残す。
+追加配列 inspected_sources: id, attempt_id, url, kind（government/customer/supplier/consortium/technical/exchange/other）, locator。searchedの全URLについて記録。entity_evidence: id, entity_id, source_id, named_subject, role（product/component/integrator/service/customer/research/other）, stage（concept/research/pilot/planned_contract/operating/product_offered/unknown）, relation（direct/parent_mapping/unknown）, claim, limitation。parent_mapping時は mapping_source_id, mapping_reason。listing_sourceは確認済URLに含める。複数URLは独立証拠の保証ではない。顧客文書の有無は宣言した分類と関係に基づく集計であり、実際の供給・契約の確認ではない。証拠の意味、所有関係、探索の網羅性はAIがレビュー。元台帳は互換維持。候補の採否、研究仮説、私的な実地試験記録は公開repo外に置く。例: examples/discovery-trace-synthetic.json。

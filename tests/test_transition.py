@@ -86,9 +86,21 @@ class TransitionTests(unittest.TestCase):
         self.assertEqual(len(model["periods"]),8)
         self.assertEqual(model["result"]["status"],"modeled_funded")
         self.assertEqual(model["result"]["quarters"][3]["shares_end"],20)
+        self.assertAlmostEqual(model["result"]["quarters"][1]["cash_end"],6.2)
+        self.assertAlmostEqual(model["result"]["terminal_trailing_profit"],45)
+        self.assertAlmostEqual(model["result"]["valuation"]["share_multiple"],1.6875)
         self.assertEqual(out["assessment"]["gate"],"hold")
         self.assertEqual(model["result"]["quarters"][3]["convertible_end"],0)
         print("TRANSITION EXAMPLE",json.dumps({"cash":[q["cash_end"] for q in model["result"]["quarters"]],"profit":[q["modeled_net_profit"] for q in model["result"]["quarters"]],"shares":model["result"]["quarters"][-1]["shares_end"],"valuation":model["result"]["valuation"]}))
+
+    def test_second_quarter_reserve_boundary(self):
+        d=example()
+        next(o for o in d["observations"] if o["id"]=="Q2_cash_operating_contribution")["value"]=-5
+        r=run(d)["models"][0]["result"]
+        self.assertEqual(r["status"],"below_reserve")
+        self.assertEqual(r["first_reserve_gap"]["quarter"],2)
+        self.assertAlmostEqual(r["first_reserve_gap"]["gap"],.8)
+        self.assertIsNone(r["valuation"])
 
     def test_period_unit_and_scope(self):
         for field,value in (("period_start","2026-01-02"),("unit","JPY:millions"),("entity","OTHER")):

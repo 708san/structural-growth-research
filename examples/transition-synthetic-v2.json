@@ -904,7 +904,7 @@
       "scope": "whole_company (synthetic)",
       "definition": "cash_operating_contribution illustrative assumption",
       "unit": "USD:millions",
-      "value": -5,
+      "value": -3,
       "kind": "analyst_assumption",
       "period_start": "2026-04-01",
       "period_end": "2026-06-30",

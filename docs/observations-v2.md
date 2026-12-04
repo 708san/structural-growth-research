@@ -11,3 +11,5 @@ linked_finance は先行産業モデルを参照し、期首観測・年次期�
 market_adoption / competitive_capture は厳密v2、年次期間・市場ID・数量単位一致を検査。価格変化率はsigned_ratio。詳細は [adoption-capture.md](adoption-capture.md)。
 
 原典転記からの単位正規化には任意の intake を利用可能。raw_value/raw_unit/normalized_decimalを保持し、欠測を数値化しない。詳細は [intake-snapshot.md](intake-snapshot.md)。
+
+quarterly_transition は厳密v2、四半期の連続性と期間・期首残高・終端倍率、資金不足時の保留を検査。詳細は [quarterly-transition.md](quarterly-transition.md)。

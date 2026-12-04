@@ -12,7 +12,8 @@ from datetime import date
 from analysis.observations import validate_observations, decode_observation
 from analysis.comparison import breakdown
 from analysis.review import review_status
-from analysis.periods import annual_periods
+from analysis.periods import annual_periods, quarterly_periods
+from analysis.transition import transition, START as TRANSITION_START, TERMINAL as TRANSITION_TERMINAL, FIELDS as TRANSITION_FIELDS
 from analysis.industry import ANNUAL_MODELS
 from analysis.adoption import market_adoption, competitive_capture, ADOPTION_START, ADOPTION_FIELDS, CAPTURE_START, CAPTURE_FIELDS
 from analysis.linked_finance import linked_finance, LINK_START, LINK_FIELDS, LINK_TERMINAL
@@ -116,6 +117,35 @@ def run(record):
             args["years"]=[p[0] for p in pairs]
             bases["years"]=[p[1] for p in pairs]
             result=funding_valuation(**args)
+            if result["status"]!="modeled_funded":
+                assessment["gate"]="hold"
+        elif kind=="quarterly_transition":
+            if not strict or model.get("scope")!="whole_company":
+                raise ValueError("quarterly transition requires strict v2 whole-company scope")
+            inputs=model.get("inputs")
+            if not isinstance(inputs,dict) or set(inputs)!=set(TRANSITION_START)|set(TRANSITION_TERMINAL)|{"quarters"}:
+                raise ValueError("quarterly transition inputs mismatch")
+            start={k:inputs[k] for k in TRANSITION_START}
+            args,bases=decode(start,TRANSITION_START)
+            for v in start.values():
+                o=observations[v["observation_id"]]
+                if o["period_start"]!=record["as_of"] or o["period_end"]!=record["as_of"] or o["kind"]=="company_forecast":
+                    raise ValueError("transition opening stock must be at cutoff")
+            qs=inputs["quarters"]
+            if not isinstance(qs,list) or not 4<=len(qs)<=200 or len(qs)%4:
+                raise ValueError("invalid transition horizon")
+            pairs=[decode(q,TRANSITION_FIELDS) for q in qs]
+            periods=quarterly_periods(qs,observations,date.fromisoformat(record["as_of"]))
+            terminal,terminal_bases=decode({"terminal_pe":inputs["terminal_pe"]},TRANSITION_TERMINAL)
+            o=observations[inputs["terminal_pe"]["observation_id"]]
+            if o["period_start"]!=periods[-1]["end"] or o["period_end"]!=periods[-1]["end"] or o["kind"]=="actual":
+                raise ValueError("terminal PE must be a future endpoint assumption")
+            args.update(terminal)
+            bases.update(terminal_bases)
+            args["quarters"]=[p[0] for p in pairs]
+            bases["quarters"]=[p[1] for p in pairs]
+            result=transition(**args)
+            result["money_unit"]=currency+":"+unit
             if result["status"]!="modeled_funded":
                 assessment["gate"]="hold"
         elif kind=="linked_finance":

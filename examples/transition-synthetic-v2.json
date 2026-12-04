@@ -1,0 +1,2671 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "currency": "USD",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "架空の計算検証用仮定。実在企業の情報ではない。",
+      "source_ids": []
+    }
+  ],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    }
+  },
+  "models": [
+    {
+      "kind": "quarterly_transition",
+      "scope": "whole_company",
+      "inputs": {
+        "initial_cash": {
+          "observation_id": "O_initial_cash"
+        },
+        "initial_debt": {
+          "observation_id": "O_initial_debt"
+        },
+        "initial_convertible": {
+          "observation_id": "O_initial_convertible"
+        },
+        "initial_ppe": {
+          "observation_id": "O_initial_ppe"
+        },
+        "initial_shares": {
+          "observation_id": "O_initial_shares"
+        },
+        "current_cap": {
+          "observation_id": "O_current_cap"
+        },
+        "terminal_pe": {
+          "observation_id": "T_terminal_pe"
+        },
+        "quarters": [
+          {
+            "revenue": {
+              "observation_id": "Q1_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q1_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q1_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q1_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q1_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q1_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q1_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q1_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q1_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q1_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q1_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q1_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q1_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q1_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q1_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q1_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q1_conversion_price"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "Q2_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q2_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q2_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q2_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q2_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q2_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q2_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q2_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q2_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q2_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q2_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q2_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q2_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q2_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q2_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q2_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q2_conversion_price"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "Q3_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q3_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q3_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q3_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q3_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q3_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q3_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q3_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q3_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q3_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q3_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q3_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q3_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q3_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q3_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q3_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q3_conversion_price"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "Q4_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q4_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q4_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q4_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q4_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q4_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q4_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q4_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q4_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q4_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q4_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q4_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q4_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q4_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q4_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q4_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q4_conversion_price"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "Q5_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q5_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q5_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q5_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q5_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q5_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q5_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q5_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q5_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q5_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q5_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q5_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q5_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q5_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q5_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q5_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q5_conversion_price"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "Q6_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q6_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q6_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q6_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q6_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q6_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q6_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q6_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q6_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q6_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q6_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q6_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q6_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q6_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q6_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q6_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q6_conversion_price"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "Q7_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q7_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q7_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q7_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q7_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q7_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q7_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q7_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q7_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q7_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q7_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q7_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q7_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q7_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q7_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q7_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q7_conversion_price"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "Q8_revenue"
+            },
+            "cash_operating_contribution": {
+              "observation_id": "Q8_cash_operating_contribution"
+            },
+            "depreciation": {
+              "observation_id": "Q8_depreciation"
+            },
+            "capex": {
+              "observation_id": "Q8_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "Q8_working_capital_increase"
+            },
+            "debt_draw": {
+              "observation_id": "Q8_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "Q8_debt_repayment"
+            },
+            "convertible_repayment": {
+              "observation_id": "Q8_convertible_repayment"
+            },
+            "convertible_convert": {
+              "observation_id": "Q8_convertible_convert"
+            },
+            "equity_raise": {
+              "observation_id": "Q8_equity_raise"
+            },
+            "late_equity_raise": {
+              "observation_id": "Q8_late_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "Q8_minimum_cash"
+            },
+            "debt_rate": {
+              "observation_id": "Q8_debt_rate"
+            },
+            "convertible_rate": {
+              "observation_id": "Q8_convertible_rate"
+            },
+            "tax_rate": {
+              "observation_id": "Q8_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "Q8_issue_price"
+            },
+            "conversion_price": {
+              "observation_id": "Q8_conversion_price"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "entity": "SYNTHETIC",
+  "observations": [
+    {
+      "id": "O_initial_cash",
+      "metric": "initial_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "initial_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 50,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "O_initial_debt",
+      "metric": "initial_debt",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "initial_debt illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "O_initial_convertible",
+      "metric": "initial_convertible",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "initial_convertible illustrative assumption",
+      "unit": "USD:millions",
+      "value": 40,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "O_initial_ppe",
+      "metric": "initial_ppe",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "initial_ppe illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "O_initial_shares",
+      "metric": "initial_shares",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "initial_shares illustrative assumption",
+      "unit": "shares:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "O_current_cap",
+      "metric": "current_cap",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "current_cap illustrative assumption",
+      "unit": "USD:millions",
+      "value": 200,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "T_terminal_pe",
+      "metric": "terminal_pe",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "terminal_pe illustrative assumption",
+      "unit": "multiple",
+      "value": 15,
+      "kind": "analyst_assumption",
+      "period_start": "2027-12-31",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": -60,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 30,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q1_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": -5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q2_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-04-01",
+      "period_end": "2026-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q3_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-07-01",
+      "period_end": "2026-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 40,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q4_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-10-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q5_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-03-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q6_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-04-01",
+      "period_end": "2027-06-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q7_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-07-01",
+      "period_end": "2027-09-30",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "revenue illustrative assumption",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_cash_operating_contribution",
+      "metric": "cash_operating_contribution",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "cash_operating_contribution illustrative assumption",
+      "unit": "USD:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "depreciation illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "capex illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "working_capital_increase illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_draw illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_convertible_repayment",
+      "metric": "convertible_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_repayment illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_convertible_convert",
+      "metric": "convertible_convert",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_convert illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_late_equity_raise",
+      "metric": "late_equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "late_equity_raise illustrative assumption",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "minimum_cash illustrative assumption",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_debt_rate",
+      "metric": "debt_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "debt_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.08,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_convertible_rate",
+      "metric": "convertible_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "convertible_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.04,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "tax_rate illustrative assumption",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "issue_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "Q8_conversion_price",
+      "metric": "conversion_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company (synthetic)",
+      "definition": "conversion_price illustrative assumption",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-10-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    }
+  ]
+}

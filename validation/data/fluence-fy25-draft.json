@@ -1,0 +1,165 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "entity": "Fluence Energy, Inc.",
+  "currency": "USD",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894125000081/flnc-20250930.htm",
+      "published": "2025-11-25",
+      "accessed": "2026-12-04",
+      "locator": "Item 7 Results of Operations, Consolidated Statements of Operations"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894125000081/flnc-20250930.htm",
+      "published": "2025-11-25",
+      "accessed": "2026-12-04",
+      "locator": "Note 4 Revenue from Contracts with Customers, revenue disaggregation and remaining performance obligations"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894125000081/flnc-20250930.htm",
+      "published": "2025-11-25",
+      "accessed": "2026-12-04",
+      "locator": "Consolidated Statements of Cash Flows; cash and cash equivalents reconciliation"
+    },
+    {
+      "id": "S4",
+      "url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-2025-financial-results-and-initiates",
+      "published": "2025-11-24",
+      "accessed": "2026-12-04",
+      "locator": "Financial highlights, annual recurring revenue, liquidity footnotes"
+    },
+    {
+      "id": "S5",
+      "url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-record-performance-2024-and-initiates",
+      "published": "2024-11-25",
+      "accessed": "2026-12-04",
+      "locator": "Fiscal Year 2025 Outlook"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F1",
+      "kind": "fact",
+      "text": "FY2025 consolidated revenue 2,262,830, FY2024 2,698,562; FY2025 gross profit 295,785 and consolidated net loss 67,989, all USD thousands.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "fact",
+      "text": "FY2025 products and solutions 2,172,360; services 84,439; digital applications 6,031; FY2024 services 45,353, all USD thousands.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "fact",
+      "text": "FY2025 operating cash flow -145,538, software capital expenditures 14,915 and property and equipment purchases 14,884, all USD thousands; cash and equivalents 690,768 and restricted cash 23,862 as at 2025-09-30.",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "fact",
+      "text": "Remaining performance obligations at 2025-09-30 approximately USD 5.3 billion; customers may terminate or defer under certain conditions.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C1",
+      "kind": "company_claim",
+      "text": "Company expected 55 to 60 percent of the September 2025 remaining performance obligations to be recognized over the next 12 months.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "C2",
+      "kind": "company_claim",
+      "text": "Company reported approximately USD 148 million annual recurring revenue at FY2025 year end, a point-in-time operating metric rather than GAAP recognized revenue.",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "id": "C3",
+      "kind": "company_claim",
+      "text": "Initial FY2025 revenue outlook USD 3.6 to 4.4 billion, November 25 2024.",
+      "source_ids": [
+        "S5"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "fact",
+      "text": "The FY2025 press release reports the ARR metric at approximately USD 148 million; the fact of reporting is distinct from independent verification.",
+      "source_ids": [
+        "S4"
+      ]
+    }
+  ],
+  "observations": [],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "Public numerical regression only; risk assessment not performed in fixture."
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "Public numerical regression only; risk assessment not performed in fixture."
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "Public numerical regression only; risk assessment not performed in fixture."
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "Public numerical regression only; risk assessment not performed in fixture."
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "Public numerical regression only; risk assessment not performed in fixture."
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "Public numerical regression only; risk assessment not performed in fixture."
+    }
+  },
+  "models": []
+}

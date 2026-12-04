@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "entity": "Fluence Energy, Inc.",
+    "scope": "consolidated",
+    "kind": "actual",
+    "period_start": "2024-10-01",
+    "period_end": "2025-09-30",
+    "raw_unit": "USD:thousands",
+    "unit": "USD:millions"
+  },
+  "rows": [
+    {
+      "id": "N1",
+      "metric": "revenue",
+      "raw_value": "2262830",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "GAAP recognized revenue"
+    },
+    {
+      "id": "N2",
+      "metric": "revenue",
+      "raw_value": "2698562",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "GAAP recognized revenue",
+      "period_start": "2023-10-01",
+      "period_end": "2024-09-30"
+    },
+    {
+      "id": "N3",
+      "metric": "gross_profit",
+      "raw_value": "295785",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "GAAP gross profit"
+    },
+    {
+      "id": "N4",
+      "metric": "net_profit",
+      "raw_value": "-67989",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "Consolidated net loss, including noncontrolling interests"
+    },
+    {
+      "id": "N5",
+      "metric": "products_revenue",
+      "raw_value": "2172360",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "Recognized product and solution revenue"
+    },
+    {
+      "id": "N6",
+      "metric": "service_revenue",
+      "raw_value": "84439",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "Recognized service revenue, includes augmentation"
+    },
+    {
+      "id": "N7",
+      "metric": "digital_revenue",
+      "raw_value": "6031",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "Recognized digital application revenue"
+    },
+    {
+      "id": "N8",
+      "metric": "service_revenue",
+      "raw_value": "45353",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "Recognized service revenue, includes augmentation",
+      "period_start": "2023-10-01",
+      "period_end": "2024-09-30"
+    },
+    {
+      "id": "N9",
+      "metric": "operating_cf",
+      "raw_value": "-145538",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Net cash used in operating activities"
+    },
+    {
+      "id": "N10",
+      "metric": "software_capex",
+      "raw_value": "14915",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Capital expenditures on software, positive cash expenditure"
+    },
+    {
+      "id": "N11",
+      "metric": "ppe_capex",
+      "raw_value": "14884",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Property and equipment purchases, positive cash expenditure"
+    },
+    {
+      "id": "N12",
+      "metric": "cash",
+      "raw_value": "690768",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Cash and equivalents excluding restricted cash",
+      "period_start": "2025-09-30",
+      "period_end": "2025-09-30"
+    },
+    {
+      "id": "N13",
+      "metric": "restricted_cash",
+      "raw_value": "23862",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Restricted cash",
+      "period_start": "2025-09-30",
+      "period_end": "2025-09-30"
+    },
+    {
+      "id": "N14",
+      "metric": "backlog",
+      "raw_value": "5300",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Approximate remaining performance obligations",
+      "period_start": "2025-09-30",
+      "period_end": "2025-09-30",
+      "raw_unit": "USD:millions"
+    },
+    {
+      "id": "N15",
+      "metric": "backlog_conversion_low",
+      "raw_value": "55",
+      "claim_ids": [
+        "C1"
+      ],
+      "definition": "Expected share of opening RPO recognized next 12 months",
+      "kind": "company_forecast",
+      "period_start": "2025-10-01",
+      "period_end": "2026-09-30",
+      "raw_unit": "percent",
+      "unit": "ratio"
+    },
+    {
+      "id": "N16",
+      "metric": "backlog_conversion_high",
+      "raw_value": "60",
+      "claim_ids": [
+        "C1"
+      ],
+      "definition": "Expected share of opening RPO recognized next 12 months",
+      "kind": "company_forecast",
+      "period_start": "2025-10-01",
+      "period_end": "2026-09-30",
+      "raw_unit": "percent",
+      "unit": "ratio"
+    },
+    {
+      "id": "N17",
+      "metric": "arr",
+      "raw_value": "148",
+      "claim_ids": [
+        "F5",
+        "C2"
+      ],
+      "definition": "Approximate annual recurring revenue run-rate operating metric; not recognized GAAP revenue",
+      "period_start": "2025-09-30",
+      "period_end": "2025-09-30",
+      "raw_unit": "USD:millions",
+      "kind": "actual"
+    },
+    {
+      "id": "N18",
+      "metric": "renewal_rate",
+      "raw_value": null,
+      "claim_ids": [],
+      "definition": "Comparable contract renewal rate not verified",
+      "unit": "ratio",
+      "missing_reason": "Not verified in consulted sources"
+    }
+  ]
+}

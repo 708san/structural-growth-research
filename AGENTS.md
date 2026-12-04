@@ -37,3 +37,5 @@
 更新研究・仮説履歴は docs/continuity-ledger.md を参照。私的な保存先と再取得を確認し、期限到達を自動的な仮説否定や採点変更としない。
 
 長期の構造変化・技術知財・経営ビジョンの深掘りは methodology/strategic-inference.md を参照。任意の因果鎖検査は docs/causal-audit.md。AIが機序と反証を考察し、コードは構造検査のみ。
+
+大型案件型事業では methodology/project-business.md を参照。受注・履行・売上認識・入金・資金調達とARRの区別、期末と基準日の時点差を確認する。

@@ -8,3 +8,5 @@
 Fluenceの公開数値・原典の部分統合試験: [fluence-integration.md](fluence-integration.md)。既存対象・基準日を維持。全軸評価と独立比較は未完了。
 
 Mobileye公開資料の部分統合試験: [mobileye-integration.md](mobileye-integration.md)。全軸・独立比較は未完了。
+
+NVIDIA公開資料の部分統合試験: [nvidia-integration.md](nvidia-integration.md)。事前選定3社で部分試験を実施。全軸・独立比較は未完了。

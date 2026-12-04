@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "entity": "NVIDIA Corporation",
+    "scope": "consolidated",
+    "kind": "actual",
+    "period_start": "2025-07-28",
+    "period_end": "2025-10-26",
+    "raw_unit": "USD:millions",
+    "unit": "USD:millions"
+  },
+  "rows": [
+    {
+      "id": "N1",
+      "metric": "revenue",
+      "raw_value": "57006",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "consolidated"
+    },
+    {
+      "id": "N2",
+      "metric": "revenue",
+      "raw_value": "35082",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "consolidated",
+      "period_start": "2024-07-29",
+      "period_end": "2024-10-27"
+    },
+    {
+      "id": "N3",
+      "metric": "gross_profit",
+      "raw_value": "41849",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP gross profit"
+    },
+    {
+      "id": "N4",
+      "metric": "operating_profit",
+      "raw_value": "36010",
+      "claim_ids": [
+        "F1"
+      ],
+      "definition": "US GAAP operating income"
+    },
+    {
+      "id": "N5",
+      "metric": "revenue",
+      "raw_value": "51215",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:Data Center"
+    },
+    {
+      "id": "N6",
+      "metric": "revenue",
+      "raw_value": "43028",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:Data Center/Compute"
+    },
+    {
+      "id": "N7",
+      "metric": "revenue",
+      "raw_value": "8187",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:Data Center/Networking"
+    },
+    {
+      "id": "N8",
+      "metric": "revenue",
+      "raw_value": "4265",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:Gaming"
+    },
+    {
+      "id": "N9",
+      "metric": "revenue",
+      "raw_value": "760",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:Professional Visualization"
+    },
+    {
+      "id": "N10",
+      "metric": "revenue",
+      "raw_value": "592",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:Automotive"
+    },
+    {
+      "id": "N11",
+      "metric": "revenue",
+      "raw_value": "174",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:OEM and Other"
+    },
+    {
+      "id": "N12",
+      "metric": "revenue",
+      "raw_value": "3127",
+      "claim_ids": [
+        "F2"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "end_market:Data Center/Networking",
+      "period_start": "2024-07-29",
+      "period_end": "2024-10-27"
+    },
+    {
+      "id": "N13",
+      "metric": "revenue",
+      "raw_value": "50908",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "segment:Compute & Networking"
+    },
+    {
+      "id": "N14",
+      "metric": "revenue",
+      "raw_value": "6098",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "US GAAP recognized revenue",
+      "scope": "segment:Graphics"
+    },
+    {
+      "id": "N15",
+      "metric": "direct_customer_revenue_share",
+      "raw_value": "22",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Displayed share of total consolidated revenue",
+      "scope": "direct_customer:A",
+      "raw_unit": "percent",
+      "unit": "ratio"
+    },
+    {
+      "id": "N16",
+      "metric": "direct_customer_revenue_share",
+      "raw_value": "15",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Displayed share of total consolidated revenue",
+      "scope": "direct_customer:B",
+      "raw_unit": "percent",
+      "unit": "ratio"
+    },
+    {
+      "id": "N17",
+      "metric": "direct_customer_revenue_share",
+      "raw_value": "13",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Displayed share of total consolidated revenue",
+      "scope": "direct_customer:C",
+      "raw_unit": "percent",
+      "unit": "ratio"
+    },
+    {
+      "id": "N18",
+      "metric": "direct_customer_revenue_share",
+      "raw_value": "11",
+      "claim_ids": [
+        "F3"
+      ],
+      "definition": "Displayed share of total consolidated revenue",
+      "scope": "direct_customer:D",
+      "raw_unit": "percent",
+      "unit": "ratio"
+    },
+    {
+      "id": "N19",
+      "metric": "operating_cf",
+      "raw_value": "66530",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Net cash provided by operating activities",
+      "period_start": "2025-01-27",
+      "period_end": "2025-10-26"
+    },
+    {
+      "id": "N20",
+      "metric": "asset_purchases",
+      "raw_value": "4758",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Purchases of property and equipment and intangible assets, positive expenditure",
+      "period_start": "2025-01-27",
+      "period_end": "2025-10-26"
+    },
+    {
+      "id": "N21",
+      "metric": "asset_principal_payments",
+      "raw_value": "97",
+      "claim_ids": [
+        "F4"
+      ],
+      "definition": "Principal payments on property and equipment and intangible assets, positive expenditure",
+      "period_start": "2025-01-27",
+      "period_end": "2025-10-26"
+    },
+    {
+      "id": "N22",
+      "metric": "company_fcf",
+      "raw_value": "61675",
+      "claim_ids": [
+        "F5"
+      ],
+      "definition": "Company FCF includes purchases and related principal payments",
+      "period_start": "2025-01-27",
+      "period_end": "2025-10-26"
+    },
+    {
+      "id": "N23",
+      "metric": "end_customer_revenue_share",
+      "raw_value": null,
+      "claim_ids": [],
+      "definition": "Comparable ultimate-customer concentration",
+      "unit": "ratio",
+      "missing_reason": "Direct-customer data cannot identify ultimate customers"
+    }
+  ]
+}

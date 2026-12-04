@@ -31,3 +31,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 案件型事業の調査: [手順](methodology/project-business.md)、[Fluence公開資料の部分統合試験](validation/fluence-integration.md)。
 
 設計採用型事業: [調査手順](methodology/design-win-business.md)、[Mobileye部分統合試験](validation/mobileye-integration.md)。
+
+プラットフォーム型事業: [調査手順](methodology/platform-business.md)、[NVIDIA部分統合試験](validation/nvidia-integration.md)。

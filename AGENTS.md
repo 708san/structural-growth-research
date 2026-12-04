@@ -41,3 +41,5 @@
 大型案件型事業では methodology/project-business.md を参照。受注・履行・売上認識・入金・資金調達とARRの区別、期末と基準日の時点差を確認する。
 
 設計採用型事業では methodology/design-win-business.md を参照。採用決定と購入義務・出荷を区別し、表示値の丸め差を原典で確認する。
+
+プラットフォーム型事業では methodology/platform-business.md を参照。技術・補完資産・顧客内製・供給依存を区別し、売上分類の重複と現金指標の定義差を検証。

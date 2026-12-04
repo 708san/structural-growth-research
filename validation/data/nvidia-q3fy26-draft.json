@@ -1,0 +1,141 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "entity": "NVIDIA Corporation",
+  "currency": "USD",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "published": "2025-11-19",
+      "accessed": "2026-12-04",
+      "locator": "Condensed Consolidated Statements of Income"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "published": "2025-11-19",
+      "accessed": "2026-12-04",
+      "locator": "Note 13 Segment Information, Revenue by End Market"
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "published": "2025-11-19",
+      "accessed": "2026-12-04",
+      "locator": "Note 13 Segment Information, reportable segments and customer concentration"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+      "published": "2025-11-19",
+      "accessed": "2026-12-04",
+      "locator": "Condensed Consolidated Statements of Cash Flows"
+    },
+    {
+      "id": "S5",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2026",
+      "published": "2025-11-19",
+      "accessed": "2026-12-04",
+      "locator": "Reconciliation of GAAP to Non-GAAP financial measures: free cash flow"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F1",
+      "kind": "fact",
+      "text": "Q3 FY26 revenue 57006, gross profit 41849, operating income 36010; Q3 FY25 revenue 35082. USD millions.",
+      "source_ids": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "fact",
+      "text": "Q3 FY26 data center 51215 (compute 43028, networking 8187), gaming 4265, professional visualization 760, automotive 592, OEM and other 174. Prior Q3 networking 3127. USD millions.",
+      "source_ids": [
+        "S2"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "fact",
+      "text": "Q3 FY26 reportable segment revenues: Compute & Networking 50908 and Graphics 6098. Reported direct customer shares of consolidated revenue: 22, 15, 13, 11 percent.",
+      "source_ids": [
+        "S3"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "fact",
+      "text": "Nine months FY26: operating cash flow 66530, purchases related to property and equipment and intangible assets 4758, related principal payments 97. USD millions; expenditures recorded as positive magnitudes.",
+      "source_ids": [
+        "S4"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "fact",
+      "text": "Company reported nine-month free cash flow 61675, using both asset purchases and associated principal payments. USD millions.",
+      "source_ids": [
+        "S5"
+      ]
+    }
+  ],
+  "observations": [],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "Numerical regression only."
+    }
+  },
+  "models": []
+}

@@ -14,3 +14,5 @@ AIは性能測定条件と顧客の支払理由を解釈する。プログラム
 大型蓄電・設備・建設など案件型の事業は [project-business.md](project-business.md) を併用。受注残、売上認識、現金の転換を分離する。
 
 車載半導体・部品・組込みソフトでは [design-win-business.md](design-win-business.md) を併用。
+
+半導体・開発基盤・クラウド等は [platform-business.md](platform-business.md) を併用。

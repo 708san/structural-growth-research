@@ -5,3 +5,5 @@ v1は後方互換のため残すが、実企業の新規計算ではv2を優先�
 任意のreviewは methodology/review-checklist.md の8項目を numbers, macro, industry, technology, management, vision, valuation, counterevidence として指定。各項目state/reason/claim_idsを持つ。未入力はnot_reviewed。全項目passでもself_reviewedであり独立評価ではない。
 
 産業需給・継続収益の年次モデルもv2のみ。数量単位・数量あたり金額・期首ストックと連続年次を検査する。詳細は [industry-models.md](industry-models.md)。
+
+linked_finance は先行産業モデルを参照し、期首観測・年次期間一致・終端倍率の時点を検査する。全社範囲宣言は意味レビュー必須。詳細は [linked-finance.md](linked-finance.md)。

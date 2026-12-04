@@ -25,3 +25,5 @@
 広域企業発掘では docs/discovery-ledger.md の台帳を事前計画から使用し、可能なら analysis.discovery を実行。計画内検索実施率を市場網羅率と混同しない。
 
 供給制約・継続収益を検証する場合は docs/industry-models.md の年次モデルを必要に応じて利用。厳密v2入力と反証を維持し、現金概算を会計利益やFCFと混同しない。
+
+単一事業が企業全体を代表する場合、docs/linked-finance.md の linked_finance で先行産業モデルから財務・株主価値を連動可能。会計・資金調達仮定を意味レビューし、重大リスクは解除しない。

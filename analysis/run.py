@@ -14,6 +14,7 @@ from analysis.comparison import breakdown
 from analysis.review import review_status
 from analysis.periods import annual_periods
 from analysis.industry import ANNUAL_MODELS
+from analysis.linked_finance import linked_finance, LINK_START, LINK_FIELDS, LINK_TERMINAL
 
 RUBRIC=Path(__file__).resolve().parents[1]/"methodology/rubric.json"
 RISK_IDS={"liquidity","accounting","shareholder","technology","rights","regulation"}
@@ -114,6 +115,46 @@ def run(record):
             args["years"]=[p[0] for p in pairs]
             bases["years"]=[p[1] for p in pairs]
             result=funding_valuation(**args)
+            if result["status"]!="modeled_funded":
+                assessment["gate"]="hold"
+        elif kind=="linked_finance":
+            if not strict:
+                raise ValueError("linked finance requires schema_version=2")
+            # A reference to an already executed model prevents circularity and double counting.
+            source_index=model.get("source_model_index")
+            if type(source_index) is not int or not 0<=source_index<len(outputs):
+                raise ValueError("linked finance needs earlier operating model index")
+            source=outputs[source_index]
+            if source["kind"] not in ANNUAL_MODELS:
+                raise ValueError("linked source must be operating model")
+            if model.get("scope")!="whole_company" or models[source_index].get("scope")!="whole_company":
+                raise ValueError("linked model requires explicit whole-company scope")
+            inputs=model.get("inputs")
+            if not isinstance(inputs,dict) or set(inputs)!=set(LINK_START)|set(LINK_TERMINAL)|{"years"}:
+                raise ValueError("linked finance inputs mismatch")
+            start_inputs={k:inputs[k] for k in LINK_START}
+            args,bases=decode(start_inputs,LINK_START)
+            for v in start_inputs.values():
+                o=observations[v["observation_id"]]
+                if o["period_start"]!=record["as_of"] or o["period_end"]!=record["as_of"] or o["kind"]=="company_forecast":
+                    raise ValueError("linked opening stock must be at cutoff")
+            if not isinstance(inputs["years"],list) or not 1<=len(inputs["years"])<=50:
+                raise ValueError("invalid linked horizon")
+            pairs=[decode(y,LINK_FIELDS) for y in inputs["years"]]
+            periods=annual_periods(inputs["years"],observations,date.fromisoformat(record["as_of"]))
+            if periods!=source["periods"]:
+                raise ValueError("operating and financial periods mismatch")
+            terminal,terminal_bases=decode({"terminal_pe":inputs["terminal_pe"]},LINK_TERMINAL)
+            o=observations[inputs["terminal_pe"]["observation_id"]]
+            if o["period_start"]!=periods[-1]["end"] or o["period_end"]!=periods[-1]["end"] or o["kind"]=="actual":
+                raise ValueError("terminal PE must be a future endpoint assumption")
+            args.update(terminal)
+            bases.update(terminal_bases)
+            args["years"]=[p[0] for p in pairs]
+            bases["years"]=[p[1] for p in pairs]
+            result=linked_finance(source["result"]["years"],**args)
+            result["money_unit"]=currency+":"+unit
+            result["source_model_index"]=source_index
             if result["status"]!="modeled_funded":
                 assessment["gate"]="hold"
         elif kind in ANNUAL_MODELS:

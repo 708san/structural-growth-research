@@ -1,0 +1,1560 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "currency": "JPY",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "架空の計算検証用仮定。実在企業の情報ではない。",
+      "source_ids": []
+    }
+  ],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    }
+  },
+  "models": [
+    {
+      "kind": "market_adoption",
+      "quantity_unit": "device",
+      "market_id": "synthetic-device-market",
+      "inputs": {
+        "initial_eligible": {
+          "observation_id": "D1"
+        },
+        "initial_adopted": {
+          "observation_id": "D2"
+        },
+        "years": [
+          {
+            "new_eligible": {
+              "observation_id": "D3"
+            },
+            "market_exit_rate": {
+              "observation_id": "D4"
+            },
+            "retirement_rate": {
+              "observation_id": "D5"
+            },
+            "renewal_rate": {
+              "observation_id": "D6"
+            },
+            "conversion_rate": {
+              "observation_id": "D7"
+            }
+          },
+          {
+            "new_eligible": {
+              "observation_id": "D8"
+            },
+            "market_exit_rate": {
+              "observation_id": "D9"
+            },
+            "retirement_rate": {
+              "observation_id": "D10"
+            },
+            "renewal_rate": {
+              "observation_id": "D11"
+            },
+            "conversion_rate": {
+              "observation_id": "D12"
+            }
+          },
+          {
+            "new_eligible": {
+              "observation_id": "D13"
+            },
+            "market_exit_rate": {
+              "observation_id": "D14"
+            },
+            "retirement_rate": {
+              "observation_id": "D15"
+            },
+            "renewal_rate": {
+              "observation_id": "D16"
+            },
+            "conversion_rate": {
+              "observation_id": "D17"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "competitive_capture",
+      "quantity_unit": "device",
+      "market_id": "synthetic-device-market",
+      "scope": "whole_company",
+      "source_model_index": 0,
+      "inputs": {
+        "initial_order_share": {
+          "observation_id": "D18"
+        },
+        "initial_market_price": {
+          "observation_id": "D19"
+        },
+        "initial_premium": {
+          "observation_id": "D20"
+        },
+        "years": [
+          {
+            "share_retention": {
+              "observation_id": "D21"
+            },
+            "share_conquest": {
+              "observation_id": "D22"
+            },
+            "premium_retention": {
+              "observation_id": "D23"
+            },
+            "premium_addition": {
+              "observation_id": "D24"
+            },
+            "market_price_change": {
+              "observation_id": "D25"
+            },
+            "company_capacity": {
+              "observation_id": "D26"
+            },
+            "variable_cost": {
+              "observation_id": "D27"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "D28"
+            },
+            "capex": {
+              "observation_id": "D29"
+            },
+            "working_capital_increase": {
+              "observation_id": "D30"
+            }
+          },
+          {
+            "share_retention": {
+              "observation_id": "D31"
+            },
+            "share_conquest": {
+              "observation_id": "D32"
+            },
+            "premium_retention": {
+              "observation_id": "D33"
+            },
+            "premium_addition": {
+              "observation_id": "D34"
+            },
+            "market_price_change": {
+              "observation_id": "D35"
+            },
+            "company_capacity": {
+              "observation_id": "D36"
+            },
+            "variable_cost": {
+              "observation_id": "D37"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "D38"
+            },
+            "capex": {
+              "observation_id": "D39"
+            },
+            "working_capital_increase": {
+              "observation_id": "D40"
+            }
+          },
+          {
+            "share_retention": {
+              "observation_id": "D41"
+            },
+            "share_conquest": {
+              "observation_id": "D42"
+            },
+            "premium_retention": {
+              "observation_id": "D43"
+            },
+            "premium_addition": {
+              "observation_id": "D44"
+            },
+            "market_price_change": {
+              "observation_id": "D45"
+            },
+            "company_capacity": {
+              "observation_id": "D46"
+            },
+            "variable_cost": {
+              "observation_id": "D47"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "D48"
+            },
+            "capex": {
+              "observation_id": "D49"
+            },
+            "working_capital_increase": {
+              "observation_id": "D50"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "linked_finance",
+      "scope": "whole_company",
+      "source_model_index": 1,
+      "inputs": {
+        "initial_cash": {
+          "observation_id": "F1"
+        },
+        "initial_debt": {
+          "observation_id": "F2"
+        },
+        "initial_ppe": {
+          "observation_id": "F3"
+        },
+        "initial_shares": {
+          "observation_id": "F4"
+        },
+        "current_cap": {
+          "observation_id": "F5"
+        },
+        "terminal_pe": {
+          "observation_id": "F6"
+        },
+        "years": [
+          {
+            "depreciation": {
+              "observation_id": "F7"
+            },
+            "debt_draw": {
+              "observation_id": "F8"
+            },
+            "debt_repayment": {
+              "observation_id": "F9"
+            },
+            "equity_raise": {
+              "observation_id": "F10"
+            },
+            "minimum_cash": {
+              "observation_id": "F11"
+            },
+            "interest_rate": {
+              "observation_id": "F12"
+            },
+            "tax_rate": {
+              "observation_id": "F13"
+            },
+            "issue_price": {
+              "observation_id": "F14"
+            }
+          },
+          {
+            "depreciation": {
+              "observation_id": "F15"
+            },
+            "debt_draw": {
+              "observation_id": "F16"
+            },
+            "debt_repayment": {
+              "observation_id": "F17"
+            },
+            "equity_raise": {
+              "observation_id": "F18"
+            },
+            "minimum_cash": {
+              "observation_id": "F19"
+            },
+            "interest_rate": {
+              "observation_id": "F20"
+            },
+            "tax_rate": {
+              "observation_id": "F21"
+            },
+            "issue_price": {
+              "observation_id": "F22"
+            }
+          },
+          {
+            "depreciation": {
+              "observation_id": "F23"
+            },
+            "debt_draw": {
+              "observation_id": "F24"
+            },
+            "debt_repayment": {
+              "observation_id": "F25"
+            },
+            "equity_raise": {
+              "observation_id": "F26"
+            },
+            "minimum_cash": {
+              "observation_id": "F27"
+            },
+            "interest_rate": {
+              "observation_id": "F28"
+            },
+            "tax_rate": {
+              "observation_id": "F29"
+            },
+            "issue_price": {
+              "observation_id": "F30"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "entity": "SYNTHETIC",
+  "observations": [
+    {
+      "id": "F1",
+      "metric": "initial_cash",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic initial_cash",
+      "unit": "JPY:millions",
+      "value": 30,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2",
+      "metric": "initial_debt",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic initial_debt",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F3",
+      "metric": "initial_ppe",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic initial_ppe",
+      "unit": "JPY:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F4",
+      "metric": "initial_shares",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic initial_shares",
+      "unit": "shares:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F5",
+      "metric": "current_cap",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic current_cap",
+      "unit": "JPY:millions",
+      "value": 200,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F6",
+      "metric": "terminal_pe",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic terminal_pe",
+      "unit": "multiple",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2028-12-31",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F7",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic depreciation",
+      "unit": "JPY:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F8",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic debt_draw",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F9",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic debt_repayment",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F10",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic equity_raise",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F11",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic minimum_cash",
+      "unit": "JPY:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F12",
+      "metric": "interest_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic interest_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F13",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic tax_rate",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F14",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic issue_price",
+      "unit": "JPY/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F15",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic depreciation",
+      "unit": "JPY:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F16",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic debt_draw",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F17",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic debt_repayment",
+      "unit": "JPY:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F18",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic equity_raise",
+      "unit": "JPY:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F19",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic minimum_cash",
+      "unit": "JPY:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F20",
+      "metric": "interest_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic interest_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F21",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic tax_rate",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F22",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic issue_price",
+      "unit": "JPY/share",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F23",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic depreciation",
+      "unit": "JPY:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F24",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic debt_draw",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F25",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic debt_repayment",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F26",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic equity_raise",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F27",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic minimum_cash",
+      "unit": "JPY:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F28",
+      "metric": "interest_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic interest_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F29",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic tax_rate",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F30",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional whole company",
+      "definition": "Synthetic issue_price",
+      "unit": "JPY/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D1",
+      "metric": "initial_eligible",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic initial_eligible",
+      "unit": "quantity:device",
+      "value": 1000,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D2",
+      "metric": "initial_adopted",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic initial_adopted",
+      "unit": "quantity:device",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D3",
+      "metric": "new_eligible",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic new_eligible",
+      "unit": "quantity:device",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D4",
+      "metric": "market_exit_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic market_exit_rate",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D5",
+      "metric": "retirement_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic retirement_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D6",
+      "metric": "renewal_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic renewal_rate",
+      "unit": "ratio",
+      "value": 0.8,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D7",
+      "metric": "conversion_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic conversion_rate",
+      "unit": "ratio",
+      "value": 0.2,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D8",
+      "metric": "new_eligible",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic new_eligible",
+      "unit": "quantity:device",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D9",
+      "metric": "market_exit_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic market_exit_rate",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D10",
+      "metric": "retirement_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic retirement_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D11",
+      "metric": "renewal_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic renewal_rate",
+      "unit": "ratio",
+      "value": 0.8,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D12",
+      "metric": "conversion_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic conversion_rate",
+      "unit": "ratio",
+      "value": 0.2,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D13",
+      "metric": "new_eligible",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic new_eligible",
+      "unit": "quantity:device",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D14",
+      "metric": "market_exit_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic market_exit_rate",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D15",
+      "metric": "retirement_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic retirement_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D16",
+      "metric": "renewal_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic renewal_rate",
+      "unit": "ratio",
+      "value": 0.8,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D17",
+      "metric": "conversion_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic conversion_rate",
+      "unit": "ratio",
+      "value": 0.2,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D18",
+      "metric": "initial_order_share",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic initial_order_share",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D19",
+      "metric": "initial_market_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic initial_market_price",
+      "unit": "JPY:millions/quantity:device",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D20",
+      "metric": "initial_premium",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic initial_premium",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D21",
+      "metric": "share_retention",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic share_retention",
+      "unit": "ratio",
+      "value": 0.6,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D22",
+      "metric": "share_conquest",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic share_conquest",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D23",
+      "metric": "premium_retention",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic premium_retention",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D24",
+      "metric": "premium_addition",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic premium_addition",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D25",
+      "metric": "market_price_change",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic market_price_change",
+      "unit": "signed_ratio",
+      "value": -0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D26",
+      "metric": "company_capacity",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic company_capacity",
+      "unit": "quantity:device",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D27",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic variable_cost",
+      "unit": "JPY:millions/quantity:device",
+      "value": 4,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D28",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D29",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D30",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D31",
+      "metric": "share_retention",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic share_retention",
+      "unit": "ratio",
+      "value": 0.6,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D32",
+      "metric": "share_conquest",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic share_conquest",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D33",
+      "metric": "premium_retention",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic premium_retention",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D34",
+      "metric": "premium_addition",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic premium_addition",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D35",
+      "metric": "market_price_change",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic market_price_change",
+      "unit": "signed_ratio",
+      "value": -0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D36",
+      "metric": "company_capacity",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic company_capacity",
+      "unit": "quantity:device",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D37",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic variable_cost",
+      "unit": "JPY:millions/quantity:device",
+      "value": 4,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D38",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D39",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D40",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D41",
+      "metric": "share_retention",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic share_retention",
+      "unit": "ratio",
+      "value": 0.6,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D42",
+      "metric": "share_conquest",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic share_conquest",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D43",
+      "metric": "premium_retention",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic premium_retention",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D44",
+      "metric": "premium_addition",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic premium_addition",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D45",
+      "metric": "market_price_change",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic market_price_change",
+      "unit": "signed_ratio",
+      "value": -0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D46",
+      "metric": "company_capacity",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic company_capacity",
+      "unit": "quantity:device",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D47",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic variable_cost",
+      "unit": "JPY:millions/quantity:device",
+      "value": 4,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D48",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D49",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "D50",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional market and single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    }
+  ]
+}

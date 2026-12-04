@@ -14,6 +14,7 @@ from analysis.comparison import breakdown
 from analysis.review import review_status
 from analysis.periods import annual_periods
 from analysis.industry import ANNUAL_MODELS
+from analysis.adoption import market_adoption, competitive_capture, ADOPTION_START, ADOPTION_FIELDS, CAPTURE_START, CAPTURE_FIELDS
 from analysis.linked_finance import linked_finance, LINK_START, LINK_FIELDS, LINK_TERMINAL
 
 RUBRIC=Path(__file__).resolve().parents[1]/"methodology/rubric.json"
@@ -125,7 +126,7 @@ def run(record):
             if type(source_index) is not int or not 0<=source_index<len(outputs):
                 raise ValueError("linked finance needs earlier operating model index")
             source=outputs[source_index]
-            if source["kind"] not in ANNUAL_MODELS:
+            if source["kind"] not in set(ANNUAL_MODELS)|{"competitive_capture"}:
                 raise ValueError("linked source must be operating model")
             if model.get("scope")!="whole_company" or models[source_index].get("scope")!="whole_company":
                 raise ValueError("linked model requires explicit whole-company scope")
@@ -157,6 +158,45 @@ def run(record):
             result["source_model_index"]=source_index
             if result["status"]!="modeled_funded":
                 assessment["gate"]="hold"
+        elif kind in ("market_adoption","competitive_capture"):
+            if not strict:
+                raise ValueError("adoption/capture requires schema_version=2")
+            quantity_unit=model.get("quantity_unit")
+            market_id=model.get("market_id")
+            if not isinstance(quantity_unit,str) or not quantity_unit.strip() or quantity_unit!=quantity_unit.strip() or any(c in quantity_unit for c in ":/"):
+                raise ValueError("explicit quantity unit required")
+            if not isinstance(market_id,str) or not market_id.strip() or market_id!=market_id.strip():
+                raise ValueError("explicit market ID required")
+            fn,start_spec,row_spec=(market_adoption,ADOPTION_START,ADOPTION_FIELDS) if kind=="market_adoption" else (competitive_capture,CAPTURE_START,CAPTURE_FIELDS)
+            inputs=model.get("inputs")
+            if not isinstance(inputs,dict) or set(inputs)!=set(start_spec)|{"years"}:
+                raise ValueError("adoption/capture inputs mismatch")
+            start_inputs={k:inputs[k] for k in start_spec}
+            args,bases=decode(start_inputs,start_spec,quantity_unit)
+            for v in start_inputs.values():
+                o=observations[v["observation_id"]]
+                if o["period_start"]!=record["as_of"] or o["period_end"]!=record["as_of"] or o["kind"]=="company_forecast":
+                    raise ValueError("opening stock must be point-in-time at cutoff")
+            if not isinstance(inputs["years"],list) or not 1<=len(inputs["years"])<=50:
+                raise ValueError("invalid adoption/capture horizon")
+            pairs=[decode(y,row_spec,quantity_unit) for y in inputs["years"]]
+            periods=annual_periods(inputs["years"],observations,date.fromisoformat(record["as_of"]))
+            args["years"]=[p[0] for p in pairs]
+            bases["years"]=[p[1] for p in pairs]
+            if kind=="competitive_capture":
+                source_index=model.get("source_model_index")
+                if type(source_index) is not int or not 0<=source_index<len(outputs):
+                    raise ValueError("capture needs earlier adoption model")
+                source=outputs[source_index]
+                if source["kind"]!="market_adoption" or source["periods"]!=periods:
+                    raise ValueError("capture source kind/period mismatch")
+                if source["result"]["quantity_unit"]!=quantity_unit or source["result"]["market_id"]!=market_id:
+                    raise ValueError("capture source market/unit mismatch")
+                args["market_years"]=source["result"]["years"]
+            result=fn(**args)
+            result.update(quantity_unit=quantity_unit,market_id=market_id,money_unit=currency+":"+unit)
+            if kind=="competitive_capture":
+                result["source_model_index"]=source_index
         elif kind in ANNUAL_MODELS:
             if not strict:
                 raise ValueError("annual industry models require schema_version=2")

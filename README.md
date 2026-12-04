@@ -17,3 +17,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 産業需給・継続収益: [年次モデル入力契約](docs/industry-models.md)、架空例 `python -m analysis.run examples/industry-synthetic-v2.json`。
 
 産業・財務・株主価値の連動: [入力契約](docs/linked-finance.md)、架空例 `python -m analysis.run examples/linked-finance-synthetic-v2.json`。
+
+技術普及・競争優位: [入力契約](docs/adoption-capture.md)、架空例 `python -m analysis.run examples/adoption-synthetic-v2.json`。

@@ -9,3 +9,5 @@
 次の研究:
 保存先・保存/再取得確認:
 改善候補（必要な場合）:
+
+任意の構造化台帳（docs/continuity-ledger.md）: hypothesis_id、head_sha256、台帳の保存先、再取得・head照合結果、次の確認期限。実際に確認できた範囲のみ記入。

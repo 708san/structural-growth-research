@@ -23,3 +23,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 過去時点比較: [入力契約](docs/calibration-ledger.md)、公開資料の回帰例 `python -m analysis.calibration validation/data/pilot-guidance-plan.json validation/data/pilot-guidance-outcomes.json`。
 
 入力支援・固定版移送: [手順](docs/intake-snapshot.md)、例 `python -m analysis.intake examples/intake-draft-v2.json examples/intake-batch.json`。
+
+仮説履歴・監視期限: [運用契約](docs/continuity-ledger.md)、初期化 `python -m analysis.continuity init`。私的台帳は公開repo外に保存。

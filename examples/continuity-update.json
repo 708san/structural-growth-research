@@ -1,0 +1,45 @@
+{
+  "hypothesis_id": "H-001",
+  "entity": "SYNTHETIC",
+  "as_of": "2026-03-01",
+  "recorded_on": "2026-03-02",
+  "method_commit": "06fe9fd522287a8a8a872261e4521eace06dd8fc",
+  "thesis": "Fictional device maker may earn recurring revenue from service.",
+  "state": "undetermined",
+  "reason": "Fictional disclosure did not give attachment rate",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "Potential service revenue",
+      "source_ids": []
+    }
+  ],
+  "support": [
+    "A1"
+  ],
+  "counter": [],
+  "unknowns": [
+    "Paid contract attachment rate"
+  ],
+  "monitors": [
+    {
+      "id": "M-001",
+      "condition": "Check published paid contract attachment rate",
+      "state": "open",
+      "next_check": "2026-06-01",
+      "reason": "Fictional first check incomplete; recheck in June",
+      "claim_ids": [],
+      "areas": [
+        "industry",
+        "numbers"
+      ]
+    }
+  ],
+  "next_research": "Check next reporting period and customer contracts.",
+  "affected_areas": [
+    "industry",
+    "numbers"
+  ]
+}

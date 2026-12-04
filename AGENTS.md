@@ -43,3 +43,5 @@
 設計採用型事業では methodology/design-win-business.md を参照。採用決定と購入義務・出荷を区別し、表示値の丸め差を原典で確認する。
 
 プラットフォーム型事業では methodology/platform-business.md を参照。技術・補完資産・顧客内製・供給依存を区別し、売上分類の重複と現金指標の定義差を検証。
+
+研究品質の準備状況・比較試験は validation/paired-research-protocol.md。数値回帰と全軸評価、自己レビューと独立比較を区別する。未実施を合格としない。

@@ -33,3 +33,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 設計採用型事業: [調査手順](methodology/design-win-business.md)、[Mobileye部分統合試験](validation/mobileye-integration.md)。
 
 プラットフォーム型事業: [調査手順](methodology/platform-business.md)、[NVIDIA部分統合試験](validation/nvidia-integration.md)。
+
+研究品質の監査: [比較試験手順](validation/paired-research-protocol.md)、`python -m analysis.quality pilot validation/data`。

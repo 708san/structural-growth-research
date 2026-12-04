@@ -34,3 +34,6 @@ GitHubは方法・コード・公開可能な検証資料の正本。利用者�
 
 ## 長期構造推論
 詳細研究では methodology/strategic-inference.md を必要に応じ使用。技術成熟と商用導入を分離し、競合が利益を得る反対経路と観測条件を検討する。任意の因果鎖検査は docs/causal-audit.md。探索では全項目を強制しない。
+
+## 比較試験・進捗監査
+validation/paired-research-protocol.md に従い、既存fixtureの準備状況と別セッション比較を区別。比較条件と計画を固定し、欠測を残す。私的成果物は公開しない。

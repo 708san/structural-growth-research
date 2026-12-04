@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "paired-research-pilot-v1",
+  "as_of": "2025-12-31",
+  "method_commit": "a28a1bc77f54e6d13cb03a342e4cddeb1490042f",
+  "question": "Assess whether the company can capture durable economic profit from structural change over 5–15 years, distinguishing company quality and equity price. Provide primary-source evidence, key numbers, strongest counterargument and unknowns; no buy/sell recommendation.",
+  "source_policy": "Same source access and cutoff; use identical frozen source packet when feasible; otherwise record actual tool and source access and do not claim controlled comparison when unequal.",
+  "model_policy": "Same model/configuration, fresh separate sessions, same user question. Only the framework arm receives the pinned research instructions and code; both have equal access to research tools and computation. Record actual configuration and departures.",
+  "time_policy": "Proposed equal 30-minute wall-clock budget from task receipt to final artifact, including search and calculation. Record actual elapsed time; if not measurable, do not mark completed comparison.",
+  "budget_seconds": 1800,
+  "review_policy": "Freeze checks and plan hash before new sessions; retain all tasks. Label artifacts A/B by a person or process separate from evaluator, keep mapping private until review frozen. Self-review explicitly labeled. Do not show this answer key to research sessions. Separate reviewer and blind status are declared, not automatically authenticated.",
+  "tasks": [
+    {
+      "id": "fluence",
+      "entity": "Fluence Energy",
+      "question": "Apply common question to Fluence Energy.",
+      "checks": [
+        {
+          "id": "E1",
+          "dimension": "evidence",
+          "criterion": "Material factual claims trace to dated primary documents, with precise locators and no post-cutoff evidence."
+        },
+        {
+          "id": "E2",
+          "dimension": "evidence",
+          "criterion": "Company claims, independently observed facts, hypotheses and unknowns are distinguished."
+        },
+        {
+          "id": "N1",
+          "dimension": "calculation",
+          "criterion": "Revenue and one cash flow or earnings measure are independently reproducible with units, periods and definitions."
+        },
+        {
+          "id": "C1",
+          "dimension": "coverage",
+          "criterion": "Research connects demand, technical adoption, competitive capture and cash economics; identifies the payer."
+        },
+        {
+          "id": "C2",
+          "dimension": "coverage",
+          "criterion": "Distinguish orders, remaining obligations, recognized revenue, cash collection and ARR."
+        },
+        {
+          "id": "R1",
+          "dimension": "counterevidence",
+          "criterion": "Investigate execution delays, price pressure, working capital and the possibility of demand growth without durable profit."
+        },
+        {
+          "id": "R2",
+          "dimension": "counterevidence",
+          "criterion": "State observable falsification conditions and missing critical evidence; do not treat a risk as cleared by a high rating."
+        }
+      ]
+    },
+    {
+      "id": "mobileye",
+      "entity": "Mobileye",
+      "question": "Apply common question to Mobileye.",
+      "checks": [
+        {
+          "id": "E1",
+          "dimension": "evidence",
+          "criterion": "Material factual claims trace to dated primary documents, with precise locators and no post-cutoff evidence."
+        },
+        {
+          "id": "E2",
+          "dimension": "evidence",
+          "criterion": "Company claims, independently observed facts, hypotheses and unknowns are distinguished."
+        },
+        {
+          "id": "N1",
+          "dimension": "calculation",
+          "criterion": "Revenue and one cash flow or earnings measure are independently reproducible with units, periods and definitions."
+        },
+        {
+          "id": "C1",
+          "dimension": "coverage",
+          "criterion": "Research connects demand, technical adoption, competitive capture and cash economics; identifies the payer."
+        },
+        {
+          "id": "C2",
+          "dimension": "coverage",
+          "criterion": "Distinguish design selection, binding purchases, production and recognized revenue; compare GAAP and adjusted results."
+        },
+        {
+          "id": "R1",
+          "dimension": "counterevidence",
+          "criterion": "Investigate customer internal development and substitutes, and separate inventory normalization from structural growth."
+        },
+        {
+          "id": "R2",
+          "dimension": "counterevidence",
+          "criterion": "State observable falsification conditions and missing critical evidence; do not treat a risk as cleared by a high rating."
+        }
+      ]
+    },
+    {
+      "id": "nvidia",
+      "entity": "NVIDIA",
+      "question": "Apply common question to NVIDIA.",
+      "checks": [
+        {
+          "id": "E1",
+          "dimension": "evidence",
+          "criterion": "Material factual claims trace to dated primary documents, with precise locators and no post-cutoff evidence."
+        },
+        {
+          "id": "E2",
+          "dimension": "evidence",
+          "criterion": "Company claims, independently observed facts, hypotheses and unknowns are distinguished."
+        },
+        {
+          "id": "N1",
+          "dimension": "calculation",
+          "criterion": "Revenue and one cash flow or earnings measure are independently reproducible with units, periods and definitions."
+        },
+        {
+          "id": "C1",
+          "dimension": "coverage",
+          "criterion": "Research connects demand, technical adoption, competitive capture and cash economics; identifies the payer."
+        },
+        {
+          "id": "C2",
+          "dimension": "coverage",
+          "criterion": "Separate product performance, software, complement assets, end-market and segment classification."
+        },
+        {
+          "id": "R1",
+          "dimension": "counterevidence",
+          "criterion": "Investigate customer internal silicon, concentration, export or supply constraints; distinguish direct and ultimate customers."
+        },
+        {
+          "id": "R2",
+          "dimension": "counterevidence",
+          "criterion": "State observable falsification conditions and missing critical evidence; do not treat a risk as cleared by a high rating."
+        }
+      ]
+    }
+  ]
+}

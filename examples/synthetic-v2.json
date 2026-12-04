@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-01-01",
+  "currency": "JPY",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "架空の計算検証用仮定。実在企業の情報ではない。",
+      "source_ids": []
+    }
+  ],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    }
+  },
+  "models": [
+    {
+      "kind": "scenario",
+      "inputs": {
+        "current_cap": {
+          "observation_id": "N_current_cap"
+        },
+        "market": {
+          "observation_id": "N_market"
+        },
+        "share": {
+          "observation_id": "N_share"
+        },
+        "margin": {
+          "observation_id": "N_margin"
+        },
+        "pe": {
+          "observation_id": "N_pe"
+        },
+        "dilution": {
+          "observation_id": "N_dilution"
+        },
+        "years": {
+          "observation_id": "N_years"
+        }
+      }
+    }
+  ],
+  "entity": "SYNTHETIC",
+  "observations": [
+    {
+      "id": "N_current_cap",
+      "metric": "current_cap",
+      "entity": "SYNTHETIC",
+      "scope": "架空例",
+      "definition": "current_cap",
+      "unit": "JPY:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2025-01-01",
+      "period_end": "2030-01-01",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N_market",
+      "metric": "market",
+      "entity": "SYNTHETIC",
+      "scope": "架空例",
+      "definition": "market",
+      "unit": "JPY:millions",
+      "value": 1000,
+      "kind": "analyst_assumption",
+      "period_start": "2025-01-01",
+      "period_end": "2030-01-01",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N_share",
+      "metric": "share",
+      "entity": "SYNTHETIC",
+      "scope": "架空例",
+      "definition": "share",
+      "unit": "ratio",
+      "value": 0.2,
+      "kind": "analyst_assumption",
+      "period_start": "2025-01-01",
+      "period_end": "2030-01-01",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N_margin",
+      "metric": "margin",
+      "entity": "SYNTHETIC",
+      "scope": "架空例",
+      "definition": "margin",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2025-01-01",
+      "period_end": "2030-01-01",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N_pe",
+      "metric": "pe",
+      "entity": "SYNTHETIC",
+      "scope": "架空例",
+      "definition": "pe",
+      "unit": "multiple",
+      "value": 25,
+      "kind": "analyst_assumption",
+      "period_start": "2025-01-01",
+      "period_end": "2030-01-01",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N_dilution",
+      "metric": "dilution",
+      "entity": "SYNTHETIC",
+      "scope": "架空例",
+      "definition": "dilution",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2025-01-01",
+      "period_end": "2030-01-01",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N_years",
+      "metric": "years",
+      "entity": "SYNTHETIC",
+      "scope": "架空例",
+      "definition": "years",
+      "unit": "years",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2025-01-01",
+      "period_end": "2030-01-01",
+      "claim_ids": [
+        "A1"
+      ]
+    }
+  ]
+}

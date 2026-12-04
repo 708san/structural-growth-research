@@ -8,6 +8,9 @@ from analysis.reverse import implied_growth
 from analysis.evidence import validate
 from analysis.funding import funding_valuation
 import hashlib
+from datetime import date
+from analysis.observations import validate_observations, decode_observation
+from analysis.comparison import breakdown
 
 RUBRIC=Path(__file__).resolve().parents[1]/"methodology/rubric.json"
 RISK_IDS={"liquidity","accounting","shareholder","technology","rights","regulation"}
@@ -21,7 +24,7 @@ FUNDING_FIELDS.update(gross_margin="ratio",issue_price="price_per_share")
 FUNDING_START={"initial_cash":"money","initial_shares":"shares","current_cap":"money","terminal_profit":"money","terminal_pe":"multiple"}
 
 def run(record):
-    if not isinstance(record,dict) or type(record.get("schema_version")) is not int or record.get("schema_version")!=1:
+    if not isinstance(record,dict) or type(record.get("schema_version")) is not int or record.get("schema_version") not in (1,2):
         raise ValueError("unsupported record")
     if not isinstance(record.get("sources"),list) or not isinstance(record.get("claims"),list) or not all(isinstance(x,dict) for x in record["sources"]+record["claims"]):
         raise ValueError("invalid evidence collections")
@@ -29,6 +32,11 @@ def run(record):
     if errors:
         raise ValueError("; ".join(errors))
     claims={c["id"]:c for c in record["claims"]}
+    strict=record["schema_version"]==2
+    entity=record.get("entity")
+    if strict and (not isinstance(entity,str) or not entity.strip()):
+        raise ValueError("entity required")
+    observations=validate_observations(record.get("observations"),claims,date.fromisoformat(record["as_of"])) if strict else {}
     def linked(refs):
         return isinstance(refs,list) and bool(refs) and all(isinstance(r,str) and r in claims and claims[r]["kind"]!="unknown" for r in refs)
     def observed(refs):
@@ -57,6 +65,7 @@ def run(record):
         if r["state"]!="unresolved" and not observed(r.get("claim_ids")):
             raise ValueError("risk evidence missing")
     assessment=assess(rubric["weights"],{k:r["value"] for k,r in ratings.items()},[r["state"] for r in risks.values()])
+    assessment["breakdown"]=breakdown(rubric["weights"],{k:r["value"] for k,r in ratings.items()})
     outputs=[]
     def decode(inputs,spec):
         if not isinstance(inputs,dict) or set(inputs)!=set(spec):
@@ -65,9 +74,12 @@ def run(record):
         bases={}
         for k,u in spec.items():
             item=inputs[k]
+            expected={"money":currency+":"+unit,"shares":"shares:"+unit,"price_per_share":currency+"/share"}.get(u,u)
+            if strict:
+                o=decode_observation(item,expected,observations,k,entity)
+                item={"value":o["value"],"unit":o["unit"],"claim_ids":o["claim_ids"]}
             if not isinstance(item,dict) or not finite(item.get("value")) or not linked(item.get("claim_ids")):
                 raise ValueError("missing number or basis: "+k)
-            expected={"money":currency+":"+unit,"shares":"shares:"+unit,"price_per_share":currency+"/share"}.get(u,u)
             if item.get("unit")!=expected:
                 raise ValueError("unit mismatch: "+k)
             args[k]=item["value"]
@@ -99,7 +111,12 @@ def run(record):
             result=fn(**args)
         else:
             raise ValueError("unknown model")
-        outputs.append({"kind":kind,"result":result,"basis_kinds":bases})
+        output={"kind":kind,"result":result,"basis_kinds":bases}
+        if strict:
+            def kinds(items):
+                return {k:([kinds(y) for y in v] if isinstance(v,list) else observations[v["observation_id"]]["kind"]) for k,v in items.items()}
+            output["observation_kinds"]=kinds(model["inputs"])
+        outputs.append(output)
     digest=hashlib.sha256(json.dumps(record,sort_keys=True,ensure_ascii=False,separators=(",",":"),allow_nan=False).encode()).hexdigest()
     return {"assessment":assessment,"models":outputs,"input_sha256":digest,"rubric_version":rubric["version"],"limitations":"Structural checks only; not verification of source truth or investment merit."}
 

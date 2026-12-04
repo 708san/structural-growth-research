@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "plan_id": "pilot-guidance-2025-cutoff",
+  "plan_sha256": "c676424e921f54f8fb9f5f9c45758560548227e92c81641e69d6d6720f9cc874",
+  "reviewed_on": "2026-12-04",
+  "outcomes": [
+    {
+      "id": "nv",
+      "entity": "NVIDIA",
+      "metric": "revenue",
+      "unit": "USD:millions",
+      "scope": "consolidated",
+      "basis": "US GAAP revenue",
+      "period_start": "2025-10-27",
+      "period_end": "2026-01-25",
+      "status": "observed",
+      "value": 68127,
+      "source": {
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx",
+        "published": "2026-02-25",
+        "locator": "Q4 Fiscal 2026 Summary, revenue",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "fl",
+      "entity": "Fluence Energy",
+      "metric": "revenue",
+      "unit": "USD:millions",
+      "scope": "consolidated",
+      "basis": "US GAAP revenue",
+      "period_start": "2025-10-01",
+      "period_end": "2026-09-30",
+      "status": "observed",
+      "value": 2334.064,
+      "source": {
+        "url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-2026-financial-results",
+        "published": "2026-11-23",
+        "locator": "Consolidated Statements of Operations, total revenue; thousands divided by 1000",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "mb",
+      "entity": "Mobileye",
+      "metric": "revenue",
+      "unit": "USD:millions",
+      "scope": "consolidated",
+      "basis": "US GAAP revenue",
+      "period_start": "2024-12-29",
+      "period_end": "2025-12-27",
+      "status": "observed",
+      "value": 1894,
+      "source": {
+        "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-fourth-quarter-and-full-year-2025-results-and",
+        "published": "2026-01-22",
+        "locator": "Consolidated Statements of Operations, full year revenue",
+        "accessed": "2026-12-04"
+      }
+    }
+  ]
+}

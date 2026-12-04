@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "plan_id": "pilot-guidance-2025-cutoff",
+  "mode": "retrospective",
+  "cutoff": "2025-12-31",
+  "compiled_on": "2026-12-04",
+  "method_commit": "a016926214d72b62bf4898b164733752cab05a26",
+  "population": "Three purposively selected companies in validation/pilot-plan.md",
+  "selection_rule": "All three predefined companies; one published revenue guidance per company available at cutoff; different fiscal horizons; selected after outcomes were known",
+  "comparison_rule": "Compare guidance midpoint and same prior fiscal period revenue as no-growth baseline; report individual errors, no pooled predictive inference",
+  "targets": [
+    {
+      "id": "nv",
+      "entity": "NVIDIA",
+      "metric": "revenue",
+      "unit": "USD:millions",
+      "scope": "consolidated",
+      "basis": "US GAAP revenue",
+      "period_start": "2025-10-27",
+      "period_end": "2026-01-25",
+      "forecast": {
+        "kind": "company_guidance",
+        "low": 63700,
+        "high": 66300,
+        "source": {
+          "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2026/",
+          "published": "2025-11-19",
+          "locator": "Outlook: 65 billion USD +/- 2 percent",
+          "accessed": "2026-12-04"
+        }
+      },
+      "baseline": {
+        "entity": "NVIDIA",
+        "metric": "revenue",
+        "unit": "USD:millions",
+        "scope": "consolidated",
+        "basis": "US GAAP revenue",
+        "period_start": "2024-10-28",
+        "period_end": "2025-01-26",
+        "value": 39331,
+        "source": {
+          "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2025/",
+          "published": "2025-02-26",
+          "locator": "Q4 Fiscal 2025 Summary, revenue",
+          "accessed": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "fl",
+      "entity": "Fluence Energy",
+      "metric": "revenue",
+      "unit": "USD:millions",
+      "scope": "consolidated",
+      "basis": "US GAAP revenue",
+      "period_start": "2025-10-01",
+      "period_end": "2026-09-30",
+      "forecast": {
+        "kind": "company_guidance",
+        "low": 3200,
+        "high": 3600,
+        "source": {
+          "url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-2025-financial-results-and-initiates",
+          "published": "2025-11-24",
+          "locator": "Fiscal Year 2026 Outlook",
+          "accessed": "2026-12-04"
+        }
+      },
+      "baseline": {
+        "entity": "Fluence Energy",
+        "metric": "revenue",
+        "unit": "USD:millions",
+        "scope": "consolidated",
+        "basis": "US GAAP revenue",
+        "period_start": "2024-10-01",
+        "period_end": "2025-09-30",
+        "value": 2262.83,
+        "source": {
+          "url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-2025-financial-results-and-initiates",
+          "published": "2025-11-24",
+          "locator": "Consolidated Statements of Operations, total revenue; thousands divided by 1000",
+          "accessed": "2026-12-04"
+        }
+      }
+    },
+    {
+      "id": "mb",
+      "entity": "Mobileye",
+      "metric": "revenue",
+      "unit": "USD:millions",
+      "scope": "consolidated",
+      "basis": "US GAAP revenue",
+      "period_start": "2024-12-29",
+      "period_end": "2025-12-27",
+      "forecast": {
+        "kind": "company_guidance",
+        "low": 1845,
+        "high": 1885,
+        "source": {
+          "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2025-results-and-provides",
+          "published": "2025-10-23",
+          "locator": "Updated Financial Guidance for 2025 Fiscal Year",
+          "accessed": "2026-12-04"
+        }
+      },
+      "baseline": {
+        "entity": "Mobileye",
+        "metric": "revenue",
+        "unit": "USD:millions",
+        "scope": "consolidated",
+        "basis": "US GAAP revenue",
+        "period_start": "2023-12-31",
+        "period_end": "2024-12-28",
+        "value": 1654,
+        "source": {
+          "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-fourth-quarter-and-full-year-2024-results-and",
+          "published": "2025-01-30",
+          "locator": "Consolidated Statements of Operations, full year revenue",
+          "accessed": "2026-12-04"
+        }
+      }
+    }
+  ]
+}

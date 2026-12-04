@@ -22,3 +22,6 @@ GitHubは方法・コード・公開可能な検証資料の正本。利用者�
 
 ## 技術普及・競争優位の分析
 必要に応じ docs/adoption-capture.md の market_adoption / competitive_capture を用い、市場範囲・更新需要・競争優位の変化を反証付きで分析する。実際の出荷や市場シェアと潜在需要・注文配分を区別。
+
+## 過去時点検証
+計画・実績を分離し docs/calibration-ledger.md のハッシュ照合を利用可能。独立した時刻証跡の有無を明記。未取得を削除しない。

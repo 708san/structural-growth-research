@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "research_id": "synthetic",
+  "as_of": "2026-01-01",
+  "question": "Synthetic example only",
+  "method_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "stop_rule": "One inspected document per planned cell",
+  "scope": [
+    {
+      "id": "s1",
+      "region": "JP",
+      "sector": "water",
+      "route": "customer"
+    },
+    {
+      "id": "s2",
+      "region": "EU",
+      "sector": "grid",
+      "route": "policy"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "a1",
+      "scope_id": "s1",
+      "date": "2026-01-01",
+      "state": "searched",
+      "query": "synthetic",
+      "language": "ja",
+      "reason": "fictional example",
+      "urls": [
+        "https://example.org/"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "e1",
+      "name": "Synthetic Company",
+      "identity": "synthetic:1",
+      "region": "JP",
+      "sector": "water",
+      "decision": "candidate",
+      "listing": "unknown",
+      "reason": "fictional hypothesis",
+      "counterevidence": "competition",
+      "next_check": "contract",
+      "attempt_ids": [
+        "a1"
+      ],
+      "previously_known": null
+    }
+  ]
+}

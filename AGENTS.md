@@ -21,3 +21,5 @@
 詳細調査の完了判定には構造化reviewを利用し、未入力・不合格・未検証を明示。実企業試験は validation/pilot-plan.md の事前条件を維持する。
 
 試用運用は OPERATIONS.md と validation/operational-evaluation.md に従う。研究と開発を区別し、引継ぎ・改善記録は必要に応じテンプレートを使う。
+
+広域企業発掘では docs/discovery-ledger.md の台帳を事前計画から使用し、可能なら analysis.discovery を実行。計画内検索実施率を市場網羅率と混同しない。

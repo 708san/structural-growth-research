@@ -1,0 +1,4 @@
+# 因果鎖の任意構造検査
+`python -m analysis.causal examples/causal-synthetic.json`
+JSONはschema_version=1, entity, question, market_scope, as_of, method_commit（完全SHA）, horizon_years（5〜15の整数）, sources/claims（既存evidence形式）, paths。baseが1本、alternativeが1本以上。各pathはid, name, role, mechanism_difference, nodes, links。nodesはstage/statementを driver, need, adoption, capture, economics の順に5個。linksは隣接ステージごとにfrom,to,mechanism,necessary_condition,rival_explanation,falsifier,next_research,state,critical（真偽値）,support/counter（主張ID）,unknowns（文字列配列）。stateはsupported/hypothesis/contested/unknown。supportedには資料付き主張を必要とし、未解決counterがある場合はcontested等を使う。unknownには不足内容を記録。支持と反証を同じ主張IDにせず、命題を分解する。
+各経路の未支持・未知と、分析者がcriticalとした箇所を抽出。全てsupportedで未知の宣言がない場合もno_declared_gapsであって証明済みではない。同一文章・機序の代替経路を拒否するが、言い換えや意味的差異の検証はAIの責任。複雑な循環・分岐は文章や別経路で補う。これは簡易な一本道表現であり複雑な因果グラフではない。確率、採点、価値評価、投資判断は計算しない。非公開の研究は公開repo外に保持する。

@@ -35,3 +35,5 @@
 財務転記・明示的単位換算と固定版移送は docs/intake-snapshot.md を参照。入力支援の結果を原典で意味レビューし、実行と取得の観測証跡を分離する。
 
 更新研究・仮説履歴は docs/continuity-ledger.md を参照。私的な保存先と再取得を確認し、期限到達を自動的な仮説否定や採点変更としない。
+
+長期の構造変化・技術知財・経営ビジョンの深掘りは methodology/strategic-inference.md を参照。任意の因果鎖検査は docs/causal-audit.md。AIが機序と反証を考察し、コードは構造検査のみ。

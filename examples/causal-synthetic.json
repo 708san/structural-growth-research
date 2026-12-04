@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "entity": "SYNTHETIC",
+  "as_of": "2026-12-04",
+  "method_commit": "d6e86c78c797a64eb18e0888312fab393043a447",
+  "question": "Can a fictional equipment maker capture durable profit?",
+  "market_scope": "Fictional industrial equipment market",
+  "horizon_years": 10,
+  "sources": [],
+  "claims": [
+    {
+      "id": "H1",
+      "kind": "hypothesis",
+      "text": "Fictional illustration, not evidence of real company performance",
+      "source_ids": []
+    }
+  ],
+  "paths": [
+    {
+      "id": "base",
+      "name": "Fictional growth path",
+      "role": "base",
+      "mechanism_difference": "Dedicated equipment becomes necessary",
+      "nodes": [
+        {
+          "stage": "driver",
+          "statement": "Automation expands"
+        },
+        {
+          "stage": "need",
+          "statement": "More dedicated components needed"
+        },
+        {
+          "stage": "adoption",
+          "statement": "Factories install dedicated devices"
+        },
+        {
+          "stage": "capture",
+          "statement": "Firm sells and services devices"
+        },
+        {
+          "stage": "economics",
+          "statement": "Recurring cash contribution grows"
+        }
+      ],
+      "links": [
+        {
+          "from": "driver",
+          "to": "need",
+          "mechanism": "More automation requires dedicated devices",
+          "necessary_condition": "Customer need must be incremental",
+          "rival_explanation": "Efficiency improvement reduces need",
+          "falsifier": "Demand fails to rise in relevant market",
+          "next_research": "Compare policy execution and demand data",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "Incremental device requirement"
+          ]
+        },
+        {
+          "from": "need",
+          "to": "adoption",
+          "mechanism": "Dedicated devices reduce downtime",
+          "necessary_condition": "Installation must be economical",
+          "rival_explanation": "Alternative architecture avoids purchase",
+          "falsifier": "Customers do not deploy at commercial scale",
+          "next_research": "Inspect customer procurement and adoption economics",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "Commercial adoption rate"
+          ]
+        },
+        {
+          "from": "adoption",
+          "to": "capture",
+          "mechanism": "Qualification favors firm contracts",
+          "necessary_condition": "Customers must pay the focal firm",
+          "rival_explanation": "Customer internalizes the function",
+          "falsifier": "Purchase data favors competitors",
+          "next_research": "Compare contracts, patents and substitutes",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "Contract retention"
+          ]
+        },
+        {
+          "from": "capture",
+          "to": "economics",
+          "mechanism": "Service contracts cover reinvestment",
+          "necessary_condition": "Cash costs and reinvestment must be covered",
+          "rival_explanation": "Price competition erodes profit",
+          "falsifier": "Cash contribution remains negative",
+          "next_research": "Reconcile segment margins and investment",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "Unit cash economics"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alternative",
+      "name": "Fictional substitution path",
+      "role": "alternative",
+      "mechanism_difference": "An integrated substitute removes dedicated equipment demand",
+      "nodes": [
+        {
+          "stage": "driver",
+          "statement": "Automation expands"
+        },
+        {
+          "stage": "need",
+          "statement": "Integrated system performs function"
+        },
+        {
+          "stage": "adoption",
+          "statement": "Factories adopt integrated system"
+        },
+        {
+          "stage": "capture",
+          "statement": "Firm loses orders"
+        },
+        {
+          "stage": "economics",
+          "statement": "Firm cash contribution declines"
+        }
+      ],
+      "links": [
+        {
+          "from": "driver",
+          "to": "need",
+          "mechanism": "Integration substitutes for dedicated devices",
+          "necessary_condition": "Customer need must be incremental",
+          "rival_explanation": "Efficiency improvement reduces need",
+          "falsifier": "Demand fails to rise in relevant market",
+          "next_research": "Compare policy execution and demand data",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "Substitution feasibility"
+          ]
+        },
+        {
+          "from": "need",
+          "to": "adoption",
+          "mechanism": "Customers prefer bundled system",
+          "necessary_condition": "Installation must be economical",
+          "rival_explanation": "Alternative architecture avoids purchase",
+          "falsifier": "Customers do not deploy at commercial scale",
+          "next_research": "Inspect customer procurement and adoption economics",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "System integration cost"
+          ]
+        },
+        {
+          "from": "adoption",
+          "to": "capture",
+          "mechanism": "Integrated vendor captures budget",
+          "necessary_condition": "Customers must pay the focal firm",
+          "rival_explanation": "Customer internalizes the function",
+          "falsifier": "Purchase data favors competitors",
+          "next_research": "Compare contracts, patents and substitutes",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "Customer purchase decisions"
+          ]
+        },
+        {
+          "from": "capture",
+          "to": "economics",
+          "mechanism": "Volume loss raises unit fixed cost",
+          "necessary_condition": "Cash costs and reinvestment must be covered",
+          "rival_explanation": "Price competition erodes profit",
+          "falsifier": "Cash contribution remains negative",
+          "next_research": "Reconcile segment margins and investment",
+          "state": "hypothesis",
+          "critical": true,
+          "support": [
+            "H1"
+          ],
+          "counter": [],
+          "unknowns": [
+            "Cost flexibility"
+          ]
+        }
+      ]
+    }
+  ]
+}

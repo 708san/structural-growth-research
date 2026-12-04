@@ -13,3 +13,5 @@ market_adoption / competitive_capture は厳密v2、年次期間・市場ID・�
 原典転記からの単位正規化には任意の intake を利用可能。raw_value/raw_unit/normalized_decimalを保持し、欠測を数値化しない。詳細は [intake-snapshot.md](intake-snapshot.md)。
 
 quarterly_transition は厳密v2、四半期の連続性と期間・期首残高・終端倍率、資金不足時の保留を検査。詳細は [quarterly-transition.md](quarterly-transition.md)。
+
+segment_projection / consolidated_operations の事業区分、外部売上宣言、共通費、観測scope・期間一致と全社財務接続は [consolidated-operations.md](consolidated-operations.md)。

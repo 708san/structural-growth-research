@@ -1,0 +1,1255 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "currency": "USD",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "架空例: 製品・サービスは外部売上のみ、非重複で全社範囲を構成。各事業の費用は共通費を含まない。数値は全て説明用仮定。",
+      "source_ids": []
+    }
+  ],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    }
+  },
+  "models": [
+    {
+      "scope": "segment:hardware",
+      "segment_id": "hardware",
+      "basis": "external_only_unallocated_corporate",
+      "kind": "supply_response",
+      "quantity_unit": "device_batch",
+      "inputs": {
+        "initial_company_capacity": {
+          "observation_id": "H0_initial_company_capacity"
+        },
+        "initial_other_capacity": {
+          "observation_id": "H0_initial_other_capacity"
+        },
+        "years": [
+          {
+            "demand": {
+              "observation_id": "H1_demand"
+            },
+            "company_additions": {
+              "observation_id": "H1_company_additions"
+            },
+            "company_retirements": {
+              "observation_id": "H1_company_retirements"
+            },
+            "other_additions": {
+              "observation_id": "H1_other_additions"
+            },
+            "other_retirements": {
+              "observation_id": "H1_other_retirements"
+            },
+            "reference_price": {
+              "observation_id": "H1_reference_price"
+            },
+            "variable_cost": {
+              "observation_id": "H1_variable_cost"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "H1_fixed_cash_cost"
+            },
+            "capex": {
+              "observation_id": "H1_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "H1_working_capital_increase"
+            },
+            "price_response": {
+              "observation_id": "H1_price_response"
+            },
+            "company_price_multiplier": {
+              "observation_id": "H1_company_price_multiplier"
+            }
+          },
+          {
+            "demand": {
+              "observation_id": "H2_demand"
+            },
+            "company_additions": {
+              "observation_id": "H2_company_additions"
+            },
+            "company_retirements": {
+              "observation_id": "H2_company_retirements"
+            },
+            "other_additions": {
+              "observation_id": "H2_other_additions"
+            },
+            "other_retirements": {
+              "observation_id": "H2_other_retirements"
+            },
+            "reference_price": {
+              "observation_id": "H2_reference_price"
+            },
+            "variable_cost": {
+              "observation_id": "H2_variable_cost"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "H2_fixed_cash_cost"
+            },
+            "capex": {
+              "observation_id": "H2_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "H2_working_capital_increase"
+            },
+            "price_response": {
+              "observation_id": "H2_price_response"
+            },
+            "company_price_multiplier": {
+              "observation_id": "H2_company_price_multiplier"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "segment_projection",
+      "scope": "segment:service",
+      "segment_id": "service",
+      "basis": "external_only_unallocated_corporate",
+      "inputs": {
+        "years": [
+          {
+            "revenue": {
+              "observation_id": "S1_revenue"
+            },
+            "cash_operating_cost": {
+              "observation_id": "S1_cash_operating_cost"
+            },
+            "capex": {
+              "observation_id": "S1_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "S1_working_capital_increase"
+            }
+          },
+          {
+            "revenue": {
+              "observation_id": "S2_revenue"
+            },
+            "cash_operating_cost": {
+              "observation_id": "S2_cash_operating_cost"
+            },
+            "capex": {
+              "observation_id": "S2_capex"
+            },
+            "working_capital_increase": {
+              "observation_id": "S2_working_capital_increase"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "consolidated_operations",
+      "scope": "whole_company",
+      "basis": "external_only_unallocated_corporate",
+      "source_model_indices": [
+        0,
+        1
+      ],
+      "expected_segment_ids": [
+        "hardware",
+        "service"
+      ],
+      "coverage_claim_ids": [
+        "A1"
+      ],
+      "inputs": {
+        "years": [
+          {
+            "corporate_cash_cost": {
+              "observation_id": "C1_corporate_cash_cost"
+            },
+            "corporate_capex": {
+              "observation_id": "C1_corporate_capex"
+            },
+            "corporate_working_capital_increase": {
+              "observation_id": "C1_corporate_working_capital_increase"
+            }
+          },
+          {
+            "corporate_cash_cost": {
+              "observation_id": "C2_corporate_cash_cost"
+            },
+            "corporate_capex": {
+              "observation_id": "C2_corporate_capex"
+            },
+            "corporate_working_capital_increase": {
+              "observation_id": "C2_corporate_working_capital_increase"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "linked_finance",
+      "scope": "whole_company",
+      "source_model_index": 2,
+      "inputs": {
+        "initial_cash": {
+          "observation_id": "F0_initial_cash"
+        },
+        "initial_debt": {
+          "observation_id": "F0_initial_debt"
+        },
+        "initial_ppe": {
+          "observation_id": "F0_initial_ppe"
+        },
+        "initial_shares": {
+          "observation_id": "F0_initial_shares"
+        },
+        "current_cap": {
+          "observation_id": "F0_current_cap"
+        },
+        "terminal_pe": {
+          "observation_id": "FT_terminal_pe"
+        },
+        "years": [
+          {
+            "depreciation": {
+              "observation_id": "F1_depreciation"
+            },
+            "debt_draw": {
+              "observation_id": "F1_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "F1_debt_repayment"
+            },
+            "equity_raise": {
+              "observation_id": "F1_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "F1_minimum_cash"
+            },
+            "interest_rate": {
+              "observation_id": "F1_interest_rate"
+            },
+            "tax_rate": {
+              "observation_id": "F1_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "F1_issue_price"
+            }
+          },
+          {
+            "depreciation": {
+              "observation_id": "F2_depreciation"
+            },
+            "debt_draw": {
+              "observation_id": "F2_debt_draw"
+            },
+            "debt_repayment": {
+              "observation_id": "F2_debt_repayment"
+            },
+            "equity_raise": {
+              "observation_id": "F2_equity_raise"
+            },
+            "minimum_cash": {
+              "observation_id": "F2_minimum_cash"
+            },
+            "interest_rate": {
+              "observation_id": "F2_interest_rate"
+            },
+            "tax_rate": {
+              "observation_id": "F2_tax_rate"
+            },
+            "issue_price": {
+              "observation_id": "F2_issue_price"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "entity": "SYNTHETIC",
+  "observations": [
+    {
+      "id": "H0_initial_company_capacity",
+      "metric": "initial_company_capacity",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic initial_company_capacity",
+      "unit": "quantity:device_batch",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H0_initial_other_capacity",
+      "metric": "initial_other_capacity",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic initial_other_capacity",
+      "unit": "quantity:device_batch",
+      "value": 90,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_demand",
+      "metric": "demand",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic demand",
+      "unit": "quantity:device_batch",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_company_additions",
+      "metric": "company_additions",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic company_additions",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_company_retirements",
+      "metric": "company_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic company_retirements",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_other_additions",
+      "metric": "other_additions",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic other_additions",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_other_retirements",
+      "metric": "other_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic other_retirements",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_reference_price",
+      "metric": "reference_price",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic reference_price",
+      "unit": "USD:millions/quantity:device_batch",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_variable_cost",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic variable_cost",
+      "unit": "USD:millions/quantity:device_batch",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_fixed_cash_cost",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic capex",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_price_response",
+      "metric": "price_response",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic price_response",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H1_company_price_multiplier",
+      "metric": "company_price_multiplier",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic company_price_multiplier",
+      "unit": "multiple",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_demand",
+      "metric": "demand",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic demand",
+      "unit": "quantity:device_batch",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_company_additions",
+      "metric": "company_additions",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic company_additions",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_company_retirements",
+      "metric": "company_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic company_retirements",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_other_additions",
+      "metric": "other_additions",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic other_additions",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_other_retirements",
+      "metric": "other_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic other_retirements",
+      "unit": "quantity:device_batch",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_reference_price",
+      "metric": "reference_price",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic reference_price",
+      "unit": "USD:millions/quantity:device_batch",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_variable_cost",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic variable_cost",
+      "unit": "USD:millions/quantity:device_batch",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_fixed_cash_cost",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic capex",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_price_response",
+      "metric": "price_response",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic price_response",
+      "unit": "ratio",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "H2_company_price_multiplier",
+      "metric": "company_price_multiplier",
+      "entity": "SYNTHETIC",
+      "scope": "segment:hardware",
+      "definition": "Synthetic company_price_multiplier",
+      "unit": "multiple",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S1_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic revenue",
+      "unit": "USD:millions",
+      "value": 50,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S1_cash_operating_cost",
+      "metric": "cash_operating_cost",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic cash_operating_cost",
+      "unit": "USD:millions",
+      "value": 35,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S1_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic capex",
+      "unit": "USD:millions",
+      "value": 2,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S1_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "USD:millions",
+      "value": -1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S2_revenue",
+      "metric": "revenue",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic revenue",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S2_cash_operating_cost",
+      "metric": "cash_operating_cost",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic cash_operating_cost",
+      "unit": "USD:millions",
+      "value": 40,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S2_capex",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic capex",
+      "unit": "USD:millions",
+      "value": 4,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "S2_working_capital_increase",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "segment:service",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "USD:millions",
+      "value": 3,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "C1_corporate_cash_cost",
+      "metric": "corporate_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "corporate_unallocated",
+      "definition": "Synthetic corporate_cash_cost",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "C1_corporate_capex",
+      "metric": "corporate_capex",
+      "entity": "SYNTHETIC",
+      "scope": "corporate_unallocated",
+      "definition": "Synthetic corporate_capex",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "C1_corporate_working_capital_increase",
+      "metric": "corporate_working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "corporate_unallocated",
+      "definition": "Synthetic corporate_working_capital_increase",
+      "unit": "USD:millions",
+      "value": 2,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "C2_corporate_cash_cost",
+      "metric": "corporate_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "corporate_unallocated",
+      "definition": "Synthetic corporate_cash_cost",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "C2_corporate_capex",
+      "metric": "corporate_capex",
+      "entity": "SYNTHETIC",
+      "scope": "corporate_unallocated",
+      "definition": "Synthetic corporate_capex",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "C2_corporate_working_capital_increase",
+      "metric": "corporate_working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "corporate_unallocated",
+      "definition": "Synthetic corporate_working_capital_increase",
+      "unit": "USD:millions",
+      "value": 2,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F0_initial_cash",
+      "metric": "initial_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic initial_cash",
+      "unit": "USD:millions",
+      "value": 30,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F0_initial_debt",
+      "metric": "initial_debt",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic initial_debt",
+      "unit": "USD:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F0_initial_ppe",
+      "metric": "initial_ppe",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic initial_ppe",
+      "unit": "USD:millions",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F0_initial_shares",
+      "metric": "initial_shares",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic initial_shares",
+      "unit": "shares:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F0_current_cap",
+      "metric": "current_cap",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic current_cap",
+      "unit": "USD:millions",
+      "value": 200,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "FT_terminal_pe",
+      "metric": "terminal_pe",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic terminal_pe",
+      "unit": "multiple",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-12-31",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic depreciation",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic debt_draw",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic debt_repayment",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic equity_raise",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic minimum_cash",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_interest_rate",
+      "metric": "interest_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic interest_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic tax_rate",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F1_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic issue_price",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_depreciation",
+      "metric": "depreciation",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic depreciation",
+      "unit": "USD:millions",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_debt_draw",
+      "metric": "debt_draw",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic debt_draw",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_debt_repayment",
+      "metric": "debt_repayment",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic debt_repayment",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_equity_raise",
+      "metric": "equity_raise",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic equity_raise",
+      "unit": "USD:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_minimum_cash",
+      "metric": "minimum_cash",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic minimum_cash",
+      "unit": "USD:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_interest_rate",
+      "metric": "interest_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic interest_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_tax_rate",
+      "metric": "tax_rate",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic tax_rate",
+      "unit": "ratio",
+      "value": 0.25,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "F2_issue_price",
+      "metric": "issue_price",
+      "entity": "SYNTHETIC",
+      "scope": "whole_company",
+      "definition": "Synthetic issue_price",
+      "unit": "USD/share",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    }
+  ]
+}

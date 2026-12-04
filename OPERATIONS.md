@@ -40,3 +40,6 @@ validation/paired-research-protocol.md に従い、既存fixtureの準備状況�
 
 ## 四半期の資金・株主価値
 年次で見えない資金不足と転換・希薄化を必要に応じ docs/quarterly-transition.md で検証。四半期内の日次資金は別調査。実企業の開始時点を合わせられない場合は未実行。
+
+## 複数事業
+事業ごとの研究を必要に応じ既存モデルまたは直接仮定で数理化し、docs/consolidated-operations.md の外部売上のみ・共通費未配賦条件で合算。条件が満たせなければ未実行。全社財務への連動は年次のみ。

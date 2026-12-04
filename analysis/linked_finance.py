@@ -1,4 +1,4 @@
-"""Conditional single-business bridge from annual operating output to equity value."""
+"""Conditional whole-company bridge from annual operating output to equity value."""
 from analysis.metrics import finite
 from analysis.engine import cagr
 
@@ -84,4 +84,4 @@ def linked_finance(operating_years, initial_cash, initial_debt, initial_ppe, ini
     return {"status":status,"first_reserve_gap_year":first_gap,"first_negative_cash_year":first_negative,
             "years":rows[:first_negative] if first_negative else rows,
             "valuation":valuation,"valuation_status":valuation_status,
-            "limitations":"Single-business simplified annual model; no intrayear liquidity, tax losses, dividends, working capital balance, nonoperating income, or financing feasibility guarantee."}
+            "limitations":"Simplified whole-company annual model; no intrayear liquidity, tax losses, dividends, working capital balance, nonoperating income, or financing feasibility guarantee."}

@@ -17,6 +17,7 @@ from analysis.transition import transition, START as TRANSITION_START, TERMINAL 
 from analysis.industry import ANNUAL_MODELS
 from analysis.adoption import market_adoption, competitive_capture, ADOPTION_START, ADOPTION_FIELDS, CAPTURE_START, CAPTURE_FIELDS
 from analysis.linked_finance import linked_finance, LINK_START, LINK_FIELDS, LINK_TERMINAL
+from analysis.consolidation import segment_projection, consolidate, segment_id, SEGMENT_FIELDS, COMMON_FIELDS, BASIS
 
 RUBRIC=Path(__file__).resolve().parents[1]/"methodology/rubric.json"
 RISK_IDS={"liquidity","accounting","shareholder","technology","rights","regulation"}
@@ -148,6 +149,69 @@ def run(record):
             result["money_unit"]=currency+":"+unit
             if result["status"]!="modeled_funded":
                 assessment["gate"]="hold"
+        elif kind in ("segment_projection","consolidated_operations"):
+            if not strict:
+                raise ValueError("segment aggregation requires strict v2")
+            inputs=model.get("inputs")
+            if not isinstance(inputs,dict) or set(inputs)!={"years"} or not isinstance(inputs["years"],list) or not 1<=len(inputs["years"])<=50:
+                raise ValueError("invalid segment annual inputs")
+            if model.get("basis")!=BASIS:
+                raise ValueError("explicit external-only basis required")
+            if kind=="segment_projection":
+                sid=model.get("segment_id")
+                if not segment_id(sid) or model.get("scope")!="segment:"+sid:
+                    raise ValueError("explicit segment scope required")
+                scope="segment:"+sid
+                spec=SEGMENT_FIELDS
+            else:
+                if model.get("scope")!="whole_company" or not linked(model.get("coverage_claim_ids")):
+                    raise ValueError("whole-company coverage rationale required")
+                scope="corporate_unallocated"
+                spec=COMMON_FIELDS
+            pairs=[decode(y,spec) for y in inputs["years"]]
+            periods=annual_periods(inputs["years"],observations,date.fromisoformat(record["as_of"]))
+            if any(observations[v["observation_id"]]["scope"]!=scope for y in inputs["years"] for v in y.values()):
+                raise ValueError("segment or corporate observation scope mismatch")
+            years=[p[0] for p in pairs]
+            bases={"years":[p[1] for p in pairs]}
+            if kind=="segment_projection":
+                result=segment_projection(years)
+                result["segment_id"]=sid
+            else:
+                ids=model.get("source_model_indices")
+                expected=model.get("expected_segment_ids")
+                if not isinstance(ids,list) or len(ids)<2 or any(type(j) is not int or not 0<=j<len(outputs) for j in ids) or len(set(ids))!=len(ids):
+                    raise ValueError("distinct earlier segment models required")
+                segments={}
+                used_refs=set()
+                for j in ids:
+                    src=outputs[j]
+                    definition=models[j]
+                    sid=definition.get("segment_id")
+                    if src["kind"] not in set(ANNUAL_MODELS)|{"competitive_capture","segment_projection"}:
+                        raise ValueError("source must be a leaf operating model")
+                    if not segment_id(sid) or sid in segments or definition.get("scope")!="segment:"+sid or definition.get("basis")!=BASIS:
+                        raise ValueError("duplicate or invalid segment scope/basis")
+                    if src.get("periods")!=periods or src["result"].get("money_unit")!=currency+":"+unit:
+                        raise ValueError("segment period or money unit mismatch")
+                    # Verify input scope at the operating leaf. Adoption market inputs can be shared
+                    # as market assumptions, but not the operating leaf's own observations.
+                    def refs(items):
+                        for v in items.values():
+                            if isinstance(v,list):
+                                for row in v:
+                                    yield from refs(row)
+                            else:
+                                yield v["observation_id"]
+                    rids=set(refs(definition["inputs"]))
+                    if rids&used_refs or any(observations[r]["scope"]!="segment:"+sid for r in rids):
+                        raise ValueError("overlapping or mis-scoped segment observations")
+                    used_refs.update(rids)
+                    segments[sid]=src["result"]["years"]
+                result=consolidate(segments,expected,years)
+                result["source_model_indices"]=ids
+                result["coverage_claim_ids"]=model["coverage_claim_ids"]
+            result["money_unit"]=currency+":"+unit
         elif kind=="linked_finance":
             if not strict:
                 raise ValueError("linked finance requires schema_version=2")
@@ -156,7 +220,7 @@ def run(record):
             if type(source_index) is not int or not 0<=source_index<len(outputs):
                 raise ValueError("linked finance needs earlier operating model index")
             source=outputs[source_index]
-            if source["kind"] not in set(ANNUAL_MODELS)|{"competitive_capture"}:
+            if source["kind"] not in set(ANNUAL_MODELS)|{"competitive_capture","consolidated_operations"}:
                 raise ValueError("linked source must be operating model")
             if model.get("scope")!="whole_company" or models[source_index].get("scope")!="whole_company":
                 raise ValueError("linked model requires explicit whole-company scope")
@@ -183,7 +247,13 @@ def run(record):
             bases.update(terminal_bases)
             args["years"]=[p[0] for p in pairs]
             bases["years"]=[p[1] for p in pairs]
+            if source["kind"]=="consolidated_operations":
+                refs=list(start_inputs.values())+[inputs["terminal_pe"]]+[v for y in inputs["years"] for v in y.values()]
+                if any(observations[v["observation_id"]]["scope"]!="whole_company" for v in refs):
+                    raise ValueError("consolidated finance requires whole-company observations")
             result=linked_finance(source["result"]["years"],**args)
+            if source["kind"]=="consolidated_operations":
+                result["operating_scope"]="declared_consolidated_segments"
             result["money_unit"]=currency+":"+unit
             result["source_model_index"]=source_index
             if result["status"]!="modeled_funded":

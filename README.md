@@ -39,3 +39,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 複雑な資本構成: [研究手順](methodology/capital-structure.md)、[Fluence公開数値の価値範囲試験](validation/fluence-capital-observation.md)。
 
 四半期の黒字移行・資金・希薄化: [入力契約](docs/quarterly-transition.md)、`python -m analysis.run examples/transition-synthetic-v2.json`。
+
+複数事業と全社財務: [入力契約](docs/consolidated-operations.md)、`python -m analysis.run examples/consolidated-synthetic-v2.json`。

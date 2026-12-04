@@ -1,0 +1,1577 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "currency": "JPY",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "架空の計算検証用仮定。実在企業の情報ではない。",
+      "source_ids": []
+    }
+  ],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "架空事例・未確認"
+    }
+  },
+  "models": [
+    {
+      "kind": "supply_response",
+      "quantity_unit": "normalized_output",
+      "inputs": {
+        "initial_company_capacity": {
+          "observation_id": "N1"
+        },
+        "initial_other_capacity": {
+          "observation_id": "N2"
+        },
+        "years": [
+          {
+            "demand": {
+              "observation_id": "N3"
+            },
+            "company_additions": {
+              "observation_id": "N4"
+            },
+            "company_retirements": {
+              "observation_id": "N5"
+            },
+            "other_additions": {
+              "observation_id": "N6"
+            },
+            "other_retirements": {
+              "observation_id": "N7"
+            },
+            "reference_price": {
+              "observation_id": "N8"
+            },
+            "variable_cost": {
+              "observation_id": "N9"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "N10"
+            },
+            "capex": {
+              "observation_id": "N11"
+            },
+            "working_capital_increase": {
+              "observation_id": "N12"
+            },
+            "price_response": {
+              "observation_id": "N13"
+            },
+            "company_price_multiplier": {
+              "observation_id": "N14"
+            }
+          },
+          {
+            "demand": {
+              "observation_id": "N15"
+            },
+            "company_additions": {
+              "observation_id": "N16"
+            },
+            "company_retirements": {
+              "observation_id": "N17"
+            },
+            "other_additions": {
+              "observation_id": "N18"
+            },
+            "other_retirements": {
+              "observation_id": "N19"
+            },
+            "reference_price": {
+              "observation_id": "N20"
+            },
+            "variable_cost": {
+              "observation_id": "N21"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "N22"
+            },
+            "capex": {
+              "observation_id": "N23"
+            },
+            "working_capital_increase": {
+              "observation_id": "N24"
+            },
+            "price_response": {
+              "observation_id": "N25"
+            },
+            "company_price_multiplier": {
+              "observation_id": "N26"
+            }
+          },
+          {
+            "demand": {
+              "observation_id": "N27"
+            },
+            "company_additions": {
+              "observation_id": "N28"
+            },
+            "company_retirements": {
+              "observation_id": "N29"
+            },
+            "other_additions": {
+              "observation_id": "N30"
+            },
+            "other_retirements": {
+              "observation_id": "N31"
+            },
+            "reference_price": {
+              "observation_id": "N32"
+            },
+            "variable_cost": {
+              "observation_id": "N33"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "N34"
+            },
+            "capex": {
+              "observation_id": "N35"
+            },
+            "working_capital_increase": {
+              "observation_id": "N36"
+            },
+            "price_response": {
+              "observation_id": "N37"
+            },
+            "company_price_multiplier": {
+              "observation_id": "N38"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "kind": "recurring_base",
+      "quantity_unit": "installed_device",
+      "inputs": {
+        "initial_installed": {
+          "observation_id": "N39"
+        },
+        "initial_paid": {
+          "observation_id": "N40"
+        },
+        "years": [
+          {
+            "new_installs": {
+              "observation_id": "N41"
+            },
+            "retirement_rate": {
+              "observation_id": "N42"
+            },
+            "retention_rate": {
+              "observation_id": "N43"
+            },
+            "activation_rate": {
+              "observation_id": "N44"
+            },
+            "attach_rate": {
+              "observation_id": "N45"
+            },
+            "equipment_price": {
+              "observation_id": "N46"
+            },
+            "equipment_cost": {
+              "observation_id": "N47"
+            },
+            "service_fee": {
+              "observation_id": "N48"
+            },
+            "service_cost": {
+              "observation_id": "N49"
+            },
+            "consumables_revenue": {
+              "observation_id": "N50"
+            },
+            "consumables_cost": {
+              "observation_id": "N51"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "N52"
+            },
+            "capex": {
+              "observation_id": "N53"
+            },
+            "working_capital_increase": {
+              "observation_id": "N54"
+            }
+          },
+          {
+            "new_installs": {
+              "observation_id": "N55"
+            },
+            "retirement_rate": {
+              "observation_id": "N56"
+            },
+            "retention_rate": {
+              "observation_id": "N57"
+            },
+            "activation_rate": {
+              "observation_id": "N58"
+            },
+            "attach_rate": {
+              "observation_id": "N59"
+            },
+            "equipment_price": {
+              "observation_id": "N60"
+            },
+            "equipment_cost": {
+              "observation_id": "N61"
+            },
+            "service_fee": {
+              "observation_id": "N62"
+            },
+            "service_cost": {
+              "observation_id": "N63"
+            },
+            "consumables_revenue": {
+              "observation_id": "N64"
+            },
+            "consumables_cost": {
+              "observation_id": "N65"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "N66"
+            },
+            "capex": {
+              "observation_id": "N67"
+            },
+            "working_capital_increase": {
+              "observation_id": "N68"
+            }
+          },
+          {
+            "new_installs": {
+              "observation_id": "N69"
+            },
+            "retirement_rate": {
+              "observation_id": "N70"
+            },
+            "retention_rate": {
+              "observation_id": "N71"
+            },
+            "activation_rate": {
+              "observation_id": "N72"
+            },
+            "attach_rate": {
+              "observation_id": "N73"
+            },
+            "equipment_price": {
+              "observation_id": "N74"
+            },
+            "equipment_cost": {
+              "observation_id": "N75"
+            },
+            "service_fee": {
+              "observation_id": "N76"
+            },
+            "service_cost": {
+              "observation_id": "N77"
+            },
+            "consumables_revenue": {
+              "observation_id": "N78"
+            },
+            "consumables_cost": {
+              "observation_id": "N79"
+            },
+            "fixed_cash_cost": {
+              "observation_id": "N80"
+            },
+            "capex": {
+              "observation_id": "N81"
+            },
+            "working_capital_increase": {
+              "observation_id": "N82"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "entity": "SYNTHETIC",
+  "observations": [
+    {
+      "id": "N1",
+      "metric": "initial_company_capacity",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic initial_company_capacity",
+      "unit": "quantity:normalized_output",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N2",
+      "metric": "initial_other_capacity",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic initial_other_capacity",
+      "unit": "quantity:normalized_output",
+      "value": 80,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N3",
+      "metric": "demand",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic demand",
+      "unit": "quantity:normalized_output",
+      "value": 120,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N4",
+      "metric": "company_additions",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_additions",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N5",
+      "metric": "company_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_retirements",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N6",
+      "metric": "other_additions",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic other_additions",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N7",
+      "metric": "other_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic other_retirements",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N8",
+      "metric": "reference_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic reference_price",
+      "unit": "JPY:millions/quantity:normalized_output",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N9",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic variable_cost",
+      "unit": "JPY:millions/quantity:normalized_output",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N10",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N11",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N12",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N13",
+      "metric": "price_response",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic price_response",
+      "unit": "ratio",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N14",
+      "metric": "company_price_multiplier",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_price_multiplier",
+      "unit": "multiple",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N15",
+      "metric": "demand",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic demand",
+      "unit": "quantity:normalized_output",
+      "value": 130,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N16",
+      "metric": "company_additions",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_additions",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N17",
+      "metric": "company_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_retirements",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N18",
+      "metric": "other_additions",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic other_additions",
+      "unit": "quantity:normalized_output",
+      "value": 60,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N19",
+      "metric": "other_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic other_retirements",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N20",
+      "metric": "reference_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic reference_price",
+      "unit": "JPY:millions/quantity:normalized_output",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N21",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic variable_cost",
+      "unit": "JPY:millions/quantity:normalized_output",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N22",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N23",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N24",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N25",
+      "metric": "price_response",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic price_response",
+      "unit": "ratio",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N26",
+      "metric": "company_price_multiplier",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_price_multiplier",
+      "unit": "multiple",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N27",
+      "metric": "demand",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic demand",
+      "unit": "quantity:normalized_output",
+      "value": 150,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N28",
+      "metric": "company_additions",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_additions",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N29",
+      "metric": "company_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_retirements",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N30",
+      "metric": "other_additions",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic other_additions",
+      "unit": "quantity:normalized_output",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N31",
+      "metric": "other_retirements",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic other_retirements",
+      "unit": "quantity:normalized_output",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N32",
+      "metric": "reference_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic reference_price",
+      "unit": "JPY:millions/quantity:normalized_output",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N33",
+      "metric": "variable_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic variable_cost",
+      "unit": "JPY:millions/quantity:normalized_output",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N34",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N35",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N36",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N37",
+      "metric": "price_response",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic price_response",
+      "unit": "ratio",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N38",
+      "metric": "company_price_multiplier",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic company_price_multiplier",
+      "unit": "multiple",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N39",
+      "metric": "initial_installed",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic initial_installed",
+      "unit": "quantity:installed_device",
+      "value": 100,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N40",
+      "metric": "initial_paid",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic initial_paid",
+      "unit": "quantity:installed_device",
+      "value": 60,
+      "kind": "analyst_assumption",
+      "period_start": "2025-12-31",
+      "period_end": "2025-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N41",
+      "metric": "new_installs",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic new_installs",
+      "unit": "quantity:installed_device",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N42",
+      "metric": "retirement_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic retirement_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N43",
+      "metric": "retention_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic retention_rate",
+      "unit": "ratio",
+      "value": 0.9,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N44",
+      "metric": "activation_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic activation_rate",
+      "unit": "ratio",
+      "value": 0.2,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N45",
+      "metric": "attach_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic attach_rate",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N46",
+      "metric": "equipment_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic equipment_price",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N47",
+      "metric": "equipment_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic equipment_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N48",
+      "metric": "service_fee",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic service_fee",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 2,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N49",
+      "metric": "service_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic service_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N50",
+      "metric": "consumables_revenue",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic consumables_revenue",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N51",
+      "metric": "consumables_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic consumables_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 0.4,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N52",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N53",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N54",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2026-01-01",
+      "period_end": "2026-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N55",
+      "metric": "new_installs",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic new_installs",
+      "unit": "quantity:installed_device",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N56",
+      "metric": "retirement_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic retirement_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N57",
+      "metric": "retention_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic retention_rate",
+      "unit": "ratio",
+      "value": 0.9,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N58",
+      "metric": "activation_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic activation_rate",
+      "unit": "ratio",
+      "value": 0.2,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N59",
+      "metric": "attach_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic attach_rate",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N60",
+      "metric": "equipment_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic equipment_price",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N61",
+      "metric": "equipment_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic equipment_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N62",
+      "metric": "service_fee",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic service_fee",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 2,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N63",
+      "metric": "service_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic service_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N64",
+      "metric": "consumables_revenue",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic consumables_revenue",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N65",
+      "metric": "consumables_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic consumables_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 0.4,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N66",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N67",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N68",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2027-01-01",
+      "period_end": "2027-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N69",
+      "metric": "new_installs",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic new_installs",
+      "unit": "quantity:installed_device",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N70",
+      "metric": "retirement_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic retirement_rate",
+      "unit": "ratio",
+      "value": 0.1,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N71",
+      "metric": "retention_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic retention_rate",
+      "unit": "ratio",
+      "value": 0.9,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N72",
+      "metric": "activation_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic activation_rate",
+      "unit": "ratio",
+      "value": 0.2,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N73",
+      "metric": "attach_rate",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic attach_rate",
+      "unit": "ratio",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N74",
+      "metric": "equipment_price",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic equipment_price",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 10,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N75",
+      "metric": "equipment_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic equipment_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 6,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N76",
+      "metric": "service_fee",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic service_fee",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 2,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N77",
+      "metric": "service_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic service_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 0.5,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N78",
+      "metric": "consumables_revenue",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic consumables_revenue",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 1,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N79",
+      "metric": "consumables_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic consumables_cost",
+      "unit": "JPY:millions/quantity:installed_device",
+      "value": 0.4,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N80",
+      "metric": "fixed_cash_cost",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic fixed_cash_cost",
+      "unit": "JPY:millions",
+      "value": 20,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N81",
+      "metric": "capex",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic capex",
+      "unit": "JPY:millions",
+      "value": 5,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    },
+    {
+      "id": "N82",
+      "metric": "working_capital_increase",
+      "entity": "SYNTHETIC",
+      "scope": "fictional single business",
+      "definition": "Synthetic working_capital_increase",
+      "unit": "JPY:millions",
+      "value": 0,
+      "kind": "analyst_assumption",
+      "period_start": "2028-01-01",
+      "period_end": "2028-12-31",
+      "claim_ids": [
+        "A1"
+      ]
+    }
+  ]
+}

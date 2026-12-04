@@ -23,3 +23,5 @@
 試用運用は OPERATIONS.md と validation/operational-evaluation.md に従う。研究と開発を区別し、引継ぎ・改善記録は必要に応じテンプレートを使う。
 
 広域企業発掘では docs/discovery-ledger.md の台帳を事前計画から使用し、可能なら analysis.discovery を実行。計画内検索実施率を市場網羅率と混同しない。
+
+供給制約・継続収益を検証する場合は docs/industry-models.md の年次モデルを必要に応じて利用。厳密v2入力と反証を維持し、現金概算を会計利益やFCFと混同しない。

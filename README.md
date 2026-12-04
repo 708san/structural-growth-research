@@ -13,3 +13,5 @@
 Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開発候補版。架空の統合例は `python -m analysis.run examples/synthetic.json`。実企業部分試験は [validation/fluence-observation.md](validation/fluence-observation.md)。公開リポジトリに個人の保有銘柄、非公開投資仮説、秘密情報を保存しない。
 
 企業発掘台帳: [入力契約](docs/discovery-ledger.md)、架空例 `python -m analysis.discovery examples/discovery-synthetic.json`。
+
+産業需給・継続収益: [年次モデル入力契約](docs/industry-models.md)、架空例 `python -m analysis.run examples/industry-synthetic-v2.json`。

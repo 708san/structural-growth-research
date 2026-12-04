@@ -13,6 +13,7 @@ from analysis.observations import validate_observations, decode_observation
 from analysis.comparison import breakdown
 from analysis.review import review_status
 from analysis.periods import annual_periods
+from analysis.industry import ANNUAL_MODELS
 
 RUBRIC=Path(__file__).resolve().parents[1]/"methodology/rubric.json"
 RISK_IDS={"liquidity","accounting","shareholder","technology","rights","regulation"}
@@ -70,7 +71,7 @@ def run(record):
     assessment["breakdown"]=breakdown(rubric["weights"],{k:r["value"] for k,r in ratings.items()})
     review=review_status(record.get("review"),claims)
     outputs=[]
-    def decode(inputs,spec):
+    def decode(inputs,spec,quantity_unit=None):
         if not isinstance(inputs,dict) or set(inputs)!=set(spec):
             raise ValueError("model inputs mismatch")
         args={}
@@ -78,6 +79,10 @@ def run(record):
         for k,u in spec.items():
             item=inputs[k]
             expected={"money":currency+":"+unit,"shares":"shares:"+unit,"price_per_share":currency+"/share"}.get(u,u)
+            if u in ("quantity","money_per_quantity"):
+                if not quantity_unit:
+                    raise ValueError("quantity unit required")
+                expected=("quantity:" if u=="quantity" else currency+":"+unit+"/quantity:")+quantity_unit
             if strict:
                 o=decode_observation(item,expected,observations,k,entity)
                 item={"value":o["value"],"unit":o["unit"],"claim_ids":o["claim_ids"]}
@@ -111,6 +116,31 @@ def run(record):
             result=funding_valuation(**args)
             if result["status"]!="modeled_funded":
                 assessment["gate"]="hold"
+        elif kind in ANNUAL_MODELS:
+            if not strict:
+                raise ValueError("annual industry models require schema_version=2")
+            quantity_unit=model.get("quantity_unit")
+            if not isinstance(quantity_unit,str) or not quantity_unit.strip() or quantity_unit!=quantity_unit.strip() or any(c in quantity_unit for c in ":/"):
+                raise ValueError("explicit quantity unit required; no colon or slash")
+            fn,start_spec,row_spec=ANNUAL_MODELS[kind]
+            inputs=model.get("inputs")
+            if not isinstance(inputs,dict) or set(inputs)!=set(start_spec)|{"years"}:
+                raise ValueError("industry inputs mismatch")
+            start_inputs={k:inputs[k] for k in start_spec}
+            args,bases=decode(start_inputs,start_spec,quantity_unit)
+            for v in start_inputs.values():
+                o=observations[v["observation_id"]]
+                if o["period_start"]!=record["as_of"] or o["period_end"]!=record["as_of"] or o["kind"]=="company_forecast":
+                    raise ValueError("opening stock must be point-in-time at cutoff")
+            if not isinstance(inputs["years"],list) or not 1<=len(inputs["years"])<=50:
+                raise ValueError("invalid industry horizon")
+            pairs=[decode(y,row_spec,quantity_unit) for y in inputs["years"]]
+            periods=annual_periods(inputs["years"],observations,date.fromisoformat(record["as_of"]))
+            args["years"]=[p[0] for p in pairs]
+            bases["years"]=[p[1] for p in pairs]
+            result=fn(**args)
+            result["quantity_unit"]=quantity_unit
+            result["money_unit"]=currency+":"+unit
         elif kind in MODELS:
             fn,spec=MODELS[kind]
             args,bases=decode(model.get("inputs"),spec)

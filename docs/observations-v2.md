@@ -3,3 +3,5 @@ v1は後方互換のため残すが、実企業の新規計算ではv2を優先�
 評価は外部25、企業の質・財務65、価格10を分離出力。未評価を0と扱わない。総合点や保留状態を勝手に売買判断に変換しない。既存配点を変更していない。
 
 任意のreviewは methodology/review-checklist.md の8項目を numbers, macro, industry, technology, management, vision, valuation, counterevidence として指定。各項目state/reason/claim_idsを持つ。未入力はnot_reviewed。全項目passでもself_reviewedであり独立評価ではない。
+
+産業需給・継続収益の年次モデルもv2のみ。数量単位・数量あたり金額・期首ストックと連続年次を検査する。詳細は [industry-models.md](industry-models.md)。

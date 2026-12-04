@@ -13,3 +13,6 @@ GitHubは方法・コード・公開可能な検証資料の正本。利用者�
 
 ## 広域発掘の記録
 企業発掘の計画・検索実績・候補採否は docs/discovery-ledger.md を参照。実行できる場合は analysis.discovery で集計し、検索済み率の分母と未探索領域を報告する。私的台帳は公開しない。
+
+## 産業・継続収益の分析
+必要な場合は docs/industry-models.md の supply_response / recurring_base を利用。入力仮定・単位・対象期間・反証を保存し、結果は条件付き。未開示の数値を無根拠に補完しない。

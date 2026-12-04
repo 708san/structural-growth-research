@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "entity": "SYNTHETIC",
+    "scope": "whole company",
+    "definition": "fictional annual assumption",
+    "kind": "analyst_assumption",
+    "period_start": "2026-01-01",
+    "period_end": "2026-12-31",
+    "claim_ids": [
+      "A1"
+    ],
+    "raw_unit": "JPY:thousands",
+    "unit": "JPY:millions"
+  },
+  "rows": [
+    {
+      "id": "N1",
+      "metric": "revenue",
+      "raw_value": "2262830"
+    },
+    {
+      "id": "N2",
+      "metric": "gross_margin",
+      "raw_value": "21.2",
+      "raw_unit": "percent",
+      "unit": "ratio"
+    },
+    {
+      "id": "N3",
+      "metric": "capex",
+      "raw_value": null,
+      "missing_reason": "not supplied",
+      "claim_ids": []
+    }
+  ]
+}

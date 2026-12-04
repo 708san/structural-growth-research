@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "as_of": "2025-12-31",
+  "entity": "SYNTHETIC",
+  "currency": "JPY",
+  "money_unit": "millions",
+  "rubric_version": "0.1",
+  "sources": [],
+  "claims": [
+    {
+      "id": "A1",
+      "kind": "hypothesis",
+      "text": "Fictional intake demonstration.",
+      "source_ids": []
+    }
+  ],
+  "observations": [],
+  "ratings": {
+    "macro": {
+      "value": null
+    },
+    "industry": {
+      "value": null
+    },
+    "value_capture": {
+      "value": null
+    },
+    "technology": {
+      "value": null
+    },
+    "management": {
+      "value": null
+    },
+    "vision": {
+      "value": null
+    },
+    "financial": {
+      "value": null
+    },
+    "valuation": {
+      "value": null
+    }
+  },
+  "risks": {
+    "liquidity": {
+      "state": "unresolved",
+      "reason": "Synthetic example"
+    },
+    "accounting": {
+      "state": "unresolved",
+      "reason": "Synthetic example"
+    },
+    "shareholder": {
+      "state": "unresolved",
+      "reason": "Synthetic example"
+    },
+    "technology": {
+      "state": "unresolved",
+      "reason": "Synthetic example"
+    },
+    "rights": {
+      "state": "unresolved",
+      "reason": "Synthetic example"
+    },
+    "regulation": {
+      "state": "unresolved",
+      "reason": "Synthetic example"
+    }
+  },
+  "models": []
+}

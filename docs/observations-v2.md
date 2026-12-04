@@ -9,3 +9,5 @@ v1は後方互換のため残すが、実企業の新規計算ではv2を優先�
 linked_finance は先行産業モデルを参照し、期首観測・年次期間一致・終端倍率の時点を検査する。全社範囲宣言は意味レビュー必須。詳細は [linked-finance.md](linked-finance.md)。
 
 market_adoption / competitive_capture は厳密v2、年次期間・市場ID・数量単位一致を検査。価格変化率はsigned_ratio。詳細は [adoption-capture.md](adoption-capture.md)。
+
+原典転記からの単位正規化には任意の intake を利用可能。raw_value/raw_unit/normalized_decimalを保持し、欠測を数値化しない。詳細は [intake-snapshot.md](intake-snapshot.md)。

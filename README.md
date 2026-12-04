@@ -21,3 +21,5 @@ Python 3.11以上で `python -m unittest discover -s tests -v`。現時点は開
 技術普及・競争優位: [入力契約](docs/adoption-capture.md)、架空例 `python -m analysis.run examples/adoption-synthetic-v2.json`。
 
 過去時点比較: [入力契約](docs/calibration-ledger.md)、公開資料の回帰例 `python -m analysis.calibration validation/data/pilot-guidance-plan.json validation/data/pilot-guidance-outcomes.json`。
+
+入力支援・固定版移送: [手順](docs/intake-snapshot.md)、例 `python -m analysis.intake examples/intake-draft-v2.json examples/intake-batch.json`。
